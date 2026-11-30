@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="400" fill="#f8fafc" rx="12"/>
+<text x="450" y="32" font-size="18" font-weight="700" text-anchor="middle" fill="#0f172a">Các thành phần của một skill</text>
+<rect x="30" y="55" width="330" height="320" rx="10" fill="#1e293b"/>
+<g font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#e2e8f0">
+<text x="48" y="90">📁 ten-skill/</text>
+<text x="48" y="125">├── 📄 SKILL.md</text>
+<text x="48" y="160">├── 📁 scripts/</text>
+<text x="48" y="190">│   ├── process_data.py</text>
+<text x="48" y="220">│   └── validate.sh</text>
+<text x="48" y="255">├── 📁 references/</text>
+<text x="48" y="285">│   ├── api-guide.md</text>
+<text x="48" y="315">│   └── examples/</text>
+<text x="48" y="350">└── 📁 assets/</text>
+<text x="48" y="375">    └── report-template.md</text>
+</g>
+<g font-size="14">
+<rect x="400" y="60" width="480" height="68" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+<text x="415" y="85" font-weight="700" fill="#14532d">SKILL.md · BẮT BUỘC</text>
+<text x="415" y="108" fill="#1e293b">Tên, mô tả (để Claude biết khi nào dùng) và quy trình thực hiện.</text>
+<rect x="400" y="145" width="480" height="68" rx="10" fill="#fef9c3" stroke="#eab308" stroke-width="2"/>
+<text x="415" y="170" font-weight="700" fill="#713f12">scripts/ · tùy chọn</text>
+<text x="415" y="193" fill="#1e293b">Mã thực thi (Python, Bash) cho bước cần chính xác hoặc lặp lại.</text>
+<rect x="400" y="230" width="480" height="68" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+<text x="415" y="255" font-weight="700" fill="#1e3a8a">references/ · tùy chọn</text>
+<text x="415" y="278" fill="#1e293b">Tài liệu tham chiếu, ví dụ; chỉ đọc khi cần để SKILL.md gọn.</text>
+<rect x="400" y="315" width="480" height="68" rx="10" fill="#fce7f3" stroke="#ec4899" stroke-width="2"/>
+<text x="415" y="340" font-weight="700" fill="#831843">assets/ · tùy chọn</text>
+<text x="415" y="363" fill="#1e293b">Tệp mẫu, tài nguyên dùng cho sản phẩm đầu ra.</text>
+</g>
+</svg>

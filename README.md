@@ -35,6 +35,8 @@ ten-skill/
 
 ### Giới thiệu từng thành phần
 
+![Các thành phần của một skill](docs/images/skill-layout.svg)
+
 | Thành phần | Bắt buộc? | Vai trò |
 |---|---|---|
 | `SKILL.md` | **Có** | Tệp chính. Đầu tệp là frontmatter (giữa hai dòng `---`) gồm `name` và `description`; Claude dựa vào `description` để quyết định khi nào dùng skill. Phần thân là quy trình, quy tắc Claude phải làm theo. |
