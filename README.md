@@ -137,14 +137,3 @@ Bắt đầu bằng *"kickoff"* để Claude lập hồ sơ của bạn, hoặc 
 
 ### Deep Research Outline
 Nêu chủ đề so sánh, ví dụ: *"So sánh các nền tảng LMS cho doanh nghiệp"*. Skill chạy 4 giai đoạn: (1) lập dàn ý và danh sách trường thông tin, (2) bổ sung đối tượng/trường nếu cần, (3) nghiên cứu sâu song song từng đối tượng, (4) xuất `report.md`. Mỗi giai đoạn đều dừng để bạn xác nhận. Skill này cần môi trường có công cụ `Agent` và tìm kiếm web (ví dụ Claude Code).
-
-## Cập nhật hoặc thêm skill mới
-
-1. Sửa nội dung trong `SKILL.md` của skill tương ứng (hoặc tạo thư mục mới theo đúng cấu trúc ở trên).
-2. Đóng gói lại thành file zip, đứng ở thư mục gốc repo để thư mục skill nằm ở gốc zip:
-
-```bash
-zip -r dist/smart-email-composer.zip smart-email-composer
-```
-
-3. Tải bản zip mới lên Claude theo hướng dẫn ở trên (xóa bản cũ trước nếu Claude báo trùng tên).
