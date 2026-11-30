@@ -59,9 +59,17 @@ STE-Skills/
 │   └── references/
 │       └── thu-vien-mau.md            # Thư viện 16 mẫu email (A1-D4)
 ├── interview-coach/
-│   ├── SKILL.md                       # Quy tắc huấn luyện, thang điểm, luồng điển hình
+│   ├── SKILL.md                       # Quy tắc, quy trình 5 chặng, bảng lệnh
 │   └── references/
-│       └── danh-sach-lenh.md          # Cách thực hiện chi tiết từng lệnh
+│       ├── huong-dan-su-dung.md       # Hướng dẫn dùng và ví dụ câu lệnh
+│       ├── bo-nho-trang-thai.md       # Mẫu khối Coaching State
+│       ├── quy-tac-cham-diem.md       # Thang điểm và nguyên nhân gốc
+│       ├── lenh-khoi-dong.md          # kickoff, stories, pitch
+│       ├── lenh-chuan-bi.md           # decode, research, prep, concerns, questions
+│       ├── lenh-luyen-tap.md          # practice, mock, present, hype
+│       ├── lenh-sau-phong-van.md      # debrief, thankyou, analyze, feedback, progress, reflect
+│       ├── lenh-ho-so-ket-noi.md      # resume, linkedin, outreach, apply
+│       └── lenh-luong-dam-phan.md     # salary, negotiate
 └── deep-research-outline/
     ├── SKILL.md                       # 4 giai đoạn nghiên cứu theo dàn ý
     └── assets/
@@ -133,7 +141,23 @@ Nói với Claude nội dung email bạn cần, ví dụ: *"Soạn email nhắc 
 ![Ví dụ minh họa dùng Smart Email Composer](docs/images/example-email.svg)
 
 ### Interview Coach
-Bắt đầu bằng *"kickoff"* để Claude lập hồ sơ của bạn, hoặc gọi thẳng lệnh cần dùng: `stories`, `decode`, `prep`, `practice`, `mock`, `analyze`, `hype`, `thankyou`, `resume`, `linkedin`, `salary`, `negotiate`... Gõ `help` để xem danh sách lệnh. Vì chat không lưu trạng thái, cuối mỗi buổi Claude sẽ xuất một khối "Coaching State"; hãy lưu lại và dán vào đầu buổi sau.
+Huấn luyện viên phỏng vấn đi cùng bạn qua 5 chặng:
+
+| Chặng | Chuỗi lệnh |
+|---|---|
+| 1. Khởi động tìm việc | `kickoff` → `stories` → `pitch` → `resume` → `linkedin` → `outreach` |
+| 2. Chuẩn bị cho một cơ hội | `decode` → `research` → `prep` → `concerns` → `questions` |
+| 3. Luyện tập | `practice` → `mock` → `present` → `hype` |
+| 4. Sau phỏng vấn | `debrief` → `thankyou` → `analyze` → `feedback` → `progress` |
+| 5. Chốt và nhìn lại | `salary` → `negotiate` → `reflect` |
+
+Cách dùng:
+1. Lần đầu, nói *"kickoff"*. Claude hỏi từng câu một để lập hồ sơ của bạn.
+2. Hoặc gọi thẳng lệnh cần dùng, ví dụ *"mock phỏng vấn hành vi cho vị trí Marketing Manager"*, *"decode [dán JD]"*, *"analyze [dán bản ghi]"*. Không nhớ lệnh thì nói nhu cầu bằng lời hoặc gõ `help`.
+3. Mỗi lệnh chạy theo quy trình riêng: Claude hỏi từng câu một, bạn tự chấm điểm trước, rồi Claude chấm theo 5 tiêu chí (Nội dung, Cấu trúc, Sự liên quan, Độ tin cậy, Tính khác biệt) và chọn 1-2 điểm sửa quan trọng nhất.
+4. Cuối mỗi lệnh Claude đưa **Đề xuất tiếp theo**. Cuối mỗi buổi Claude xuất khối **Coaching State**; vì chat không lưu trạng thái, hãy lưu lại và dán vào đầu buổi sau.
+
+Chi tiết từng lệnh nằm trong thư mục `interview-coach/references/`; xem `huong-dan-su-dung.md` để có thêm ví dụ.
 
 ### Deep Research Outline
 Nêu chủ đề so sánh, ví dụ: *"So sánh các nền tảng LMS cho doanh nghiệp"*. Skill chạy 4 giai đoạn: (1) lập dàn ý và danh sách trường thông tin, (2) bổ sung đối tượng/trường nếu cần, (3) nghiên cứu sâu song song từng đối tượng, (4) xuất `report.md`. Mỗi giai đoạn đều dừng để bạn xác nhận. Skill này cần môi trường có công cụ `Agent` và tìm kiếm web (ví dụ Claude Code).
