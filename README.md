@@ -61,7 +61,8 @@ STE-Skills/
 ├── interview-coach/
 │   ├── SKILL.md                       # Quy tắc, quy trình 5 chặng, bảng lệnh
 │   └── references/
-│       ├── huong-dan-su-dung.md       # Hướng dẫn dùng và ví dụ câu lệnh
+│       ├── dinh-tuyen-tu-dong.md      # Gói bước tự động theo nhu cầu, cách nói với người mới
+│       ├── huong-dan-su-dung.md       # Hướng dẫn dùng và ví dụ câu nói
 │       ├── bo-nho-trang-thai.md       # Mẫu khối Coaching State
 │       ├── quy-tac-cham-diem.md       # Thang điểm và nguyên nhân gốc
 │       ├── lenh-khoi-dong.md          # kickoff, stories, pitch
@@ -151,11 +152,14 @@ Huấn luyện viên phỏng vấn đi cùng bạn qua 5 chặng:
 | 4. Sau phỏng vấn | `debrief` → `thankyou` → `analyze` → `feedback` → `progress` |
 | 5. Chốt và nhìn lại | `salary` → `negotiate` → `reflect` |
 
+**Bạn không cần nhớ lệnh nào.** Chỉ cần nói điều bạn muốn, Claude tự chọn và nối các bước cho bạn. Ví dụ: *"Thứ Năm mình phỏng vấn vị trí Kế toán"*, *"Sửa CV giúp mình"*, *"Mình vừa phỏng vấn xong"*, *"Công ty gửi offer, mình nên làm gì?"*.
+
 Cách dùng:
-1. Lần đầu, nói *"kickoff"*. Claude hỏi từng câu một để lập hồ sơ của bạn.
-2. Hoặc gọi thẳng lệnh cần dùng, ví dụ *"mock phỏng vấn hành vi cho vị trí Marketing Manager"*, *"decode [dán JD]"*, *"analyze [dán bản ghi]"*. Không nhớ lệnh thì nói nhu cầu bằng lời hoặc gõ `help`.
-3. Mỗi lệnh chạy theo quy trình riêng: Claude hỏi từng câu một, bạn tự chấm điểm trước, rồi Claude chấm theo 5 tiêu chí (Nội dung, Cấu trúc, Sự liên quan, Độ tin cậy, Tính khác biệt) và chọn 1-2 điểm sửa quan trọng nhất.
-4. Cuối mỗi lệnh Claude đưa **Đề xuất tiếp theo**. Cuối mỗi buổi Claude xuất khối **Coaching State**; vì chat không lưu trạng thái, hãy lưu lại và dán vào đầu buổi sau.
+1. Nói mục tiêu bằng lời thường. Chưa rõ thì Claude hỏi lại đúng một câu.
+2. Claude nêu kế hoạch ngắn (ví dụ "mình sẽ làm 3 việc...") và tự dẫn bạn đi từng bước; bạn có thể nói "bỏ qua" hoặc "dừng" bất cứ lúc nào.
+3. Người đã quen vẫn có thể gõ thẳng lệnh, ví dụ `mock`, `decode [dán JD]`, `analyze [dán bản ghi]`, hoặc gõ `help`.
+4. Mỗi bước chạy theo quy trình riêng: Claude hỏi từng câu một, bạn tự chấm điểm trước, rồi Claude chấm theo 5 tiêu chí (Nội dung, Cấu trúc, Sự liên quan, Độ tin cậy, Tính khác biệt) và chọn 1-2 điểm sửa quan trọng nhất.
+5. Cuối mỗi bước Claude đưa **Đề xuất tiếp theo**. Cuối mỗi buổi Claude xuất khối **Coaching State**; vì chat không lưu trạng thái, hãy lưu lại và dán vào đầu buổi sau.
 
 Chi tiết từng lệnh nằm trong thư mục `interview-coach/references/`; xem `huong-dan-su-dung.md` để có thêm ví dụ.
 

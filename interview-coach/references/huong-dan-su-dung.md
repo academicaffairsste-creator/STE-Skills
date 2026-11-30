@@ -2,11 +2,23 @@
 
 Tài liệu này mô tả cách người dùng làm việc với skill và cách Claude nên phản hồi.
 
+## 0. Dành cho người mới: chỉ cần nói điều bạn muốn
+
+Bạn **không cần nhớ lệnh nào**. Hãy nói như đang nói với một người hướng dẫn:
+
+- "Mình đang tìm việc nhưng chưa biết bắt đầu từ đâu."
+- "Thứ Năm mình phỏng vấn vị trí Kế toán, giúp mình với."
+- "Mình vừa phỏng vấn xong."
+- "Sửa CV giúp mình."
+- "Công ty gửi offer, mình nên làm gì?"
+
+Claude sẽ hỏi lại nếu chưa rõ, nêu kế hoạch ngắn ("mình sẽ làm 3 việc..."), rồi dẫn bạn đi từng bước. Bạn có thể nói "bỏ qua", "dừng" hoặc "làm việc khác" bất cứ lúc nào. Các phần bên dưới dành cho người muốn tự điều khiển bằng lệnh.
+
 ## 1. Cách bắt đầu
 
 Có ba cách mở đầu một buổi:
 
-1. **Lần đầu:** nói "kickoff" hoặc "Mình đang tìm việc, hãy giúp mình". Claude hỏi từng câu một để lập hồ sơ.
+1. **Lần đầu:** nói bằng lời thường điều bạn cần (hoặc "kickoff" nếu muốn làm quen đầy đủ). Claude hỏi từng câu một và chỉ hỏi điều cần thiết.
 2. **Quay lại:** dán khối **Coaching State** của buổi trước. Claude nạp lại và đề xuất bước tiếp theo.
 3. **Có việc gấp:** gọi thẳng lệnh, ví dụ "mock phỏng vấn hành vi cho vị trí Marketing Manager". Claude chạy ngay, không bắt kickoff trước (nhưng sẽ hỏi thêm thông tin còn thiếu từng câu một).
 
