@@ -23,6 +23,7 @@ Người dùng **không cần biết tên lệnh**. Claude đọc nhu cầu, ch�
 | analyze | "phân tích bản ghi cuộc phỏng vấn" |
 | pitch | "câu giới thiệu bản thân" |
 | resume / linkedin | "sửa CV" / "sửa LinkedIn" |
+| jobs | "tìm việc phù hợp (chỉ lấy tin còn hạn)" |
 | outreach | "viết tin nhắn làm quen / nhờ giới thiệu" |
 | salary / negotiate | "trả lời câu hỏi lương" / "thương lượng offer" |
 
@@ -47,7 +48,7 @@ Mỗi gói là danh sách bước (lệnh nội bộ) Claude sẽ đi theo. Vớ
 
 ### Gói A: Mới bắt đầu tìm việc
 **Khi nào:** "mình đang tìm việc", "chưa biết bắt đầu từ đâu".
-**Bước:** làm quen nhanh (chỉ hỏi 3 thứ: vị trí mong muốn, thời hạn, nỗi lo lớn nhất) → tìm và sắp xếp câu chuyện thật → câu giới thiệu bản thân → sửa CV → sửa LinkedIn → tin nhắn làm quen.
+**Bước:** làm quen nhanh (chỉ hỏi 3 thứ: vị trí mong muốn, thời hạn, nỗi lo lớn nhất) → tìm và sắp xếp câu chuyện thật → câu giới thiệu bản thân → sửa CV → sửa LinkedIn → tìm việc phù hợp (chỉ đề xuất tin còn hạn, thống kê riêng tin đã hết hạn) → tin nhắn làm quen.
 **Điểm dừng chọn hướng:** sau câu giới thiệu bản thân, hỏi người dùng muốn làm CV hay LinkedIn trước.
 
 ### Gói B: Sắp phỏng vấn
@@ -79,7 +80,13 @@ Nếu có **vòng thuyết trình**, thêm bước chuẩn bị thuyết trình.
 - "Nhắn cho nhà tuyển dụng / xin giới thiệu" → viết tin nhắn làm quen hoặc nhờ giới thiệu.
 - "Trả lời câu hỏi trong đơn ứng tuyển" → soạn câu trả lời viết theo câu chuyện thật.
 
+### Gói I: Tìm việc
+**Khi nào:** "tìm việc giúp mình", "có tin tuyển dụng nào không".
+**Bước:** hỏi vị trí, địa điểm, cấp bậc (từng câu một, dùng lại thông tin đã có) → tìm việc và **kiểm tra hạn từng tin** → trình bày: thống kê, danh sách **chỉ tin còn hạn**, mục riêng **tin đã hết hạn**, mục **chưa rõ hạn** → hỏi người dùng muốn chuẩn bị ứng tuyển tin nào (đọc hiểu mô tả công việc, chỉnh CV, trả lời câu hỏi ứng tuyển).
+**Quy tắc:** không đề xuất tin hết hạn; chi tiết: `lenh-tim-viec.md`.
+
 ### Gói G: Người dùng dán nội dung
+- Dán **danh sách đường dẫn tin tuyển dụng** → kiểm tra hạn từng tin và tách tin hết hạn (Gói I).
 - Dán **mô tả công việc** → đọc hiểu mô tả công việc, rồi hỏi: "Bạn muốn mình tìm hiểu công ty và chuẩn bị luôn không?" (dẫn sang Gói B).
 - Dán **bản ghi phỏng vấn** → phân tích bản ghi (Gói C bước 3).
 - Dán **CV / LinkedIn** → Gói F.

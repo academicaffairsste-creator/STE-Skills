@@ -69,6 +69,7 @@ STE-Skills/
 │       ├── lenh-chuan-bi.md           # decode, research, prep, concerns, questions
 │       ├── lenh-luyen-tap.md          # practice, mock, present, hype
 │       ├── lenh-sau-phong-van.md      # debrief, thankyou, analyze, feedback, progress, reflect
+│       ├── lenh-tim-viec.md           # jobs: tìm việc, loại/tách tin hết hạn
 │       ├── lenh-ho-so-ket-noi.md      # resume, linkedin, outreach, apply
 │       └── lenh-luong-dam-phan.md     # salary, negotiate
 └── deep-research-outline/
@@ -146,7 +147,7 @@ Huấn luyện viên phỏng vấn đi cùng bạn qua 5 chặng:
 
 | Chặng | Chuỗi lệnh |
 |---|---|
-| 1. Khởi động tìm việc | `kickoff` → `stories` → `pitch` → `resume` → `linkedin` → `outreach` |
+| 1. Khởi động tìm việc | `kickoff` → `stories` → `pitch` → `resume` → `linkedin` → `jobs` → `outreach` |
 | 2. Chuẩn bị cho một cơ hội | `decode` → `research` → `prep` → `concerns` → `questions` |
 | 3. Luyện tập | `practice` → `mock` → `present` → `hype` |
 | 4. Sau phỏng vấn | `debrief` → `thankyou` → `analyze` → `feedback` → `progress` |
@@ -160,6 +161,8 @@ Cách dùng:
 3. Người đã quen vẫn có thể gõ thẳng lệnh, ví dụ `mock`, `decode [dán JD]`, `analyze [dán bản ghi]`, hoặc gõ `help`.
 4. Mỗi bước chạy theo quy trình riêng: Claude hỏi từng câu một, bạn tự chấm điểm trước, rồi Claude chấm theo 5 tiêu chí (Nội dung, Cấu trúc, Sự liên quan, Độ tin cậy, Tính khác biệt) và chọn 1-2 điểm sửa quan trọng nhất.
 5. Cuối mỗi bước Claude đưa **Đề xuất tiếp theo**. Cuối mỗi buổi Claude xuất khối **Coaching State**; vì chat không lưu trạng thái, hãy lưu lại và dán vào đầu buổi sau.
+
+**Tìm việc (`jobs`):** khi bạn nhờ tìm việc, Claude kiểm tra hạn nộp từng tin, **chỉ đề xuất tin còn hạn**, đánh dấu tin sắp hết hạn (trong 7 ngày) để nộp trước, và **thống kê riêng** tin đã hết hạn cùng tin chưa rõ hạn. Tin hết hạn không nằm trong danh sách đề xuất.
 
 Chi tiết từng lệnh nằm trong thư mục `interview-coach/references/`; xem `huong-dan-su-dung.md` để có thêm ví dụ.
 

@@ -7,7 +7,7 @@ Chat không lưu tệp giữa các buổi, nên skill dùng một khối văn b�
 - **Hồ sơ:** vị trí mục tiêu, cấp bậc, thời hạn, nỗi lo lớn nhất, kiểu chuyển nghề, mức sẵn sàng (1-5), mức thẳng thắn (1-5), các hình thức phỏng vấn đã biết.
 - **Kho câu chuyện:** mỗi câu chuyện gồm tên, chủ đề, độ mạnh 1-5, số lần đã dùng, lần dùng gần nhất, bí mật có được từ trải nghiệm.
 - **Lịch sử điểm:** ngày, lệnh, điểm 5 tiêu chí, Tín hiệu tuyển dụng.
-- **Nhật ký kết quả:** công ty, vòng, kết quả (offer / qua vòng / từ chối / đang chờ), phản hồi nhận được.
+- **Nhật ký kết quả:** công ty, vòng, kết quả (offer / qua vòng / từ chối / đang chờ), phản hồi nhận được. Với tin tuyển dụng người dùng quan tâm (từ `jobs`): vị trí, công ty, hạn nộp, trạng thái (còn hạn / sắp hết hạn / đã hết hạn).
 - **Chiến lược huấn luyện hiện hành:** trọng tâm đang theo đuổi (ví dụ "tăng độ khác biệt cho câu trả lời hành vi").
 - **Ghi chú huấn luyện:** các nguyên nhân gốc đã nhận diện, điều người dùng phản hồi, điều cần theo dõi.
 

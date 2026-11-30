@@ -1,6 +1,6 @@
 ---
 name: "interview-coach"
-description: "Huấn luyện phỏng vấn có cấu trúc: chuẩn bị, kho câu chuyện, bài tập luyện, phỏng vấn thử, phân tích bản ghi, CV/LinkedIn/giới thiệu bản thân, lương và đàm phán. Dùng cho mọi hỗ trợ về phỏng vấn hoặc tìm việc."
+description: "Huấn luyện phỏng vấn có cấu trúc: chuẩn bị, kho câu chuyện, bài tập luyện, phỏng vấn thử, phân tích bản ghi, CV/LinkedIn/giới thiệu bản thân, tìm việc còn hạn, lương và đàm phán. Dùng cho mọi hỗ trợ về phỏng vấn hoặc tìm việc."
 ---
 
 # Interview Coach (Huấn luyện phỏng vấn)
@@ -45,7 +45,7 @@ Hành trình huấn luyện chia thành 5 chặng. Mỗi chặng là một chu�
 
 | Chặng | Mục tiêu | Chuỗi lệnh |
 |---|---|---|
-| 1. Khởi động tìm việc | Hiểu hồ sơ, xây "vốn liếng" (câu chuyện, định vị, hồ sơ) | `kickoff` → `stories` → `pitch` → `resume` → `linkedin` → `outreach` |
+| 1. Khởi động tìm việc | Hiểu hồ sơ, xây "vốn liếng" (câu chuyện, định vị, hồ sơ) | `kickoff` → `stories` → `pitch` → `resume` → `linkedin` → `jobs` → `outreach` |
 | 2. Chuẩn bị cho một cơ hội | Hiểu vai trò, công ty và cách mình khớp | `decode` → `research` → `prep` → `concerns` → `questions` |
 | 3. Luyện tập | Biến chuẩn bị thành phản xạ | `practice` → `mock` → `present` (nếu có vòng thuyết trình) → `hype` |
 | 4. Sau phỏng vấn | Học từ trải nghiệm thật, giữ nhịp | `debrief` → `thankyou` → `analyze` → `feedback` → `progress` |
@@ -66,6 +66,7 @@ Lệnh phụ trợ: `apply` (câu hỏi ứng tuyển viết) và `help` (liệt
 | "Đây là bản ghi cuộc phỏng vấn" | `analyze` |
 | "Vừa phỏng vấn xong" | `debrief`, sau đó `thankyou` |
 | "Sửa CV / LinkedIn giúp mình" | `resume` / `linkedin` |
+| "Tìm việc phù hợp giúp mình" | `jobs` (chỉ đề xuất tin còn hạn, thống kê riêng tin hết hạn) |
 | "Nhắn nhà tuyển dụng thế nào?" | `outreach` |
 | "Họ hỏi mức lương mong muốn" | `salary` |
 | "Mình nhận được offer rồi" | `negotiate` |
@@ -105,6 +106,7 @@ Mọi câu trả lời được chấm theo 5 tiêu chí (Nội dung, Cấu trú
 | Chuẩn bị cho cơ hội | `decode`, `research`, `prep`, `concerns`, `questions` | `references/lenh-chuan-bi.md` |
 | Luyện tập | `practice`, `mock`, `present`, `hype` | `references/lenh-luyen-tap.md` |
 | Sau phỏng vấn và theo dõi | `debrief`, `thankyou`, `analyze`, `feedback`, `progress`, `reflect` | `references/lenh-sau-phong-van.md` |
+| Tìm việc (loại tin hết hạn) | `jobs` | `references/lenh-tim-viec.md` |
 | Hồ sơ và kết nối | `resume`, `linkedin`, `outreach`, `apply` | `references/lenh-ho-so-ket-noi.md` |
 | Lương và đàm phán | `salary`, `negotiate` | `references/lenh-luong-dam-phan.md` |
 | Trợ giúp | `help` | liệt kê bảng ở trên và "Ghép nhu cầu với lệnh" |
