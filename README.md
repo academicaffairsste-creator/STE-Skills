@@ -35,6 +35,10 @@ STE-Skills/
 └── deep-research-outline/             # (cấu trúc tương tự)
 ```
 
+Bên trong file `.zip` của mỗi skill:
+
+![Cấu trúc file zip của một skill](docs/images/zip-structure.svg)
+
 Hai tệp quan trọng trong mỗi skill:
 
 - `.claude-plugin/plugin.json`: khai báo tên (`name`) và mô tả (`description`) của skill.
@@ -61,6 +65,8 @@ cd STE-Skills
 ## Hướng dẫn tải skill lên Claude
 
 > Lưu ý: giữ nguyên file `.zip`, **không giải nén** khi tải lên. Bên trong zip phải có thư mục `skills/` và `.claude-plugin/` ở ngay gốc (các file trong `dist/` đã đúng cấu trúc này).
+
+![Quy trình tải skill lên Claude](docs/images/upload-flow.svg)
 
 ### Trên Claude.ai (web / ứng dụng desktop)
 
@@ -92,6 +98,8 @@ Lặp lại với `interview-coach` và `deep-research-outline` nếu cần. Kh�
 
 ### Smart Email Composer
 Nói với Claude nội dung email bạn cần, ví dụ: *"Soạn email nhắc khách hàng thanh toán hóa đơn quá hạn"*. Claude sẽ hỏi tối đa hai lượt về người nhận, giọng văn (trang trọng, thân thiện, ấm áp, ngắn gọn), mức khẩn, độ dài, số phương án; sau đó soạn bản nháp và chạy checklist trước khi gửi.
+
+![Ví dụ minh họa dùng Smart Email Composer](docs/images/example-email.svg)
 
 ### Interview Coach
 Bắt đầu bằng *"kickoff"* để Claude lập hồ sơ của bạn, hoặc gọi thẳng lệnh cần dùng: `stories`, `decode`, `prep`, `practice`, `mock`, `analyze`, `hype`, `thankyou`, `resume`, `linkedin`, `salary`, `negotiate`... Gõ `help` để xem danh sách lệnh. Vì chat không lưu trạng thái, cuối mỗi buổi Claude sẽ xuất một khối "Coaching State"; hãy lưu lại và dán vào đầu buổi sau.

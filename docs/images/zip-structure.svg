@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Consolas, 'Courier New', monospace">
+<rect width="900" height="330" fill="#f8fafc" rx="12"/>
+<text x="450" y="32" font-size="18" font-weight="700" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif">Cấu trúc bên trong file .zip của một skill</text>
+<rect x="30" y="55" width="400" height="245" rx="10" fill="#1e293b"/>
+<g font-size="15" fill="#e2e8f0">
+<text x="50" y="90">📦 smart-email-composer.zip</text>
+<text x="70" y="120">├── 📁 .claude-plugin/</text>
+<text x="70" y="150">│   └── 📄 plugin.json</text>
+<text x="70" y="180">└── 📁 skills/</text>
+<text x="90" y="210">    └── 📁 smart-email-composer/</text>
+<text x="90" y="240">        └── 📄 SKILL.md</text>
+</g>
+<g font-size="14" font-family="Segoe UI, Arial, sans-serif">
+<rect x="470" y="75" width="400" height="90" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+<text x="485" y="100" font-weight="700" fill="#1e3a8a">plugin.json</text>
+<text x="485" y="124" fill="#1e293b">Khai báo tên (name) và mô tả</text>
+<text x="485" y="146" fill="#1e293b">(description) của skill.</text>
+<rect x="470" y="185" width="400" height="95" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+<text x="485" y="210" font-weight="700" fill="#14532d">SKILL.md</text>
+<text x="485" y="234" fill="#1e293b">Nội dung hướng dẫn Claude làm theo.</text>
+<text x="485" y="256" fill="#1e293b">Phải nằm trong skills/&lt;tên-skill&gt;/</text>
+</g>
+<g stroke="#64748b" stroke-width="2" stroke-dasharray="5,4"><line x1="300" y1="150" x2="468" y2="120"/><line x1="300" y1="240" x2="468" y2="232"/></g>
+</svg>

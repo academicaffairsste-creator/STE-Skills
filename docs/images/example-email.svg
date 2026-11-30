@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Segoe UI, Arial, sans-serif" font-size="15">
+<rect width="900" height="470" fill="#f1f5f9" rx="12"/>
+<text x="450" y="30" font-size="18" font-weight="700" text-anchor="middle" fill="#0f172a">Ví dụ: dùng skill Smart Email Composer (minh họa)</text>
+<rect x="420" y="50" width="460" height="52" rx="14" fill="#2563eb"/>
+<text x="440" y="82" fill="#fff">Soạn email nhắc khách hàng thanh toán hóa đơn quá hạn</text>
+<rect x="20" y="118" width="560" height="125" rx="14" fill="#fff" stroke="#cbd5e1"/>
+<text x="38" y="145" font-weight="700" fill="#0f172a">Claude hỏi tùy chọn:</text>
+<text x="38" y="172" fill="#334155">• Giọng văn: Trang trọng (Khuyên dùng) / Thân thiện / Ấm áp / Ngắn gọn</text>
+<text x="38" y="196" fill="#334155">• Mức khẩn: Bình thường / Trong 24 giờ / Trong ngày</text>
+<text x="38" y="220" fill="#334155">• Độ dài: Ngắn / Vừa / Chi tiết   • Số phương án: 1 / 2 / 3 bản</text>
+<rect x="620" y="258" width="260" height="40" rx="14" fill="#2563eb"/>
+<text x="640" y="284" fill="#fff">Trang trọng, ngắn, 1 bản</text>
+<rect x="20" y="314" width="700" height="140" rx="14" fill="#fff" stroke="#cbd5e1"/>
+<text x="38" y="341" font-weight="700" fill="#0f172a">Bản nháp:</text>
+<text x="38" y="366" fill="#334155"><tspan font-weight="700">Subject:</tspan> Nhắc thanh toán hóa đơn [số HĐ] trước [ngày]</text>
+<text x="38" y="392" fill="#334155">Kính gửi [anh/chị] [Tên], hóa đơn [số HĐ] đã quá hạn từ [ngày].</text>
+<text x="38" y="416" fill="#334155">Vui lòng phản hồi trước [ngày giờ] để chúng tôi cập nhật. Trân trọng.</text>
+<text x="38" y="442" font-style="italic" fill="#64748b">Bạn muốn chỉnh sang giọng nào: trang trọng hơn, thân thiện hơn, hay ngắn hơn?</text>
+</svg>
