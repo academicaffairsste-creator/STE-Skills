@@ -1,0 +1,13 @@
+# Mẫu fields.yaml - sao chép vào ./{topic_slug}/fields.yaml rồi điền nội dung
+categories:
+  - name: "Thông tin cơ bản"
+    fields:
+      - name: "release_date"
+        description: "Ngày phát hành"
+        detail_level: brief      # brief | moderate | detailed
+  - name: "Tính năng kỹ thuật"
+    fields:
+      - name: "key_features"
+        description: "Các tính năng chính"
+        detail_level: moderate
+uncertain: []

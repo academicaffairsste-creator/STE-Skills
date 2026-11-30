@@ -1,0 +1,13 @@
+# Mẫu outline.yaml - sao chép vào ./{topic_slug}/outline.yaml rồi điền nội dung
+topic: "Chủ đề nghiên cứu"
+items:
+  - name: "Tên đối tượng 1"
+    category: "Nhóm"
+    description: "Mô tả ngắn"
+  - name: "Tên đối tượng 2"
+    category: "Nhóm"
+    description: "Mô tả ngắn"
+execution:
+  batch_size: 5        # số đối tượng chạy song song mỗi lô
+  items_per_agent: 1
+  output_dir: ./results

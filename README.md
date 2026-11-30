@@ -18,31 +18,60 @@ Kho lưu trữ các **skill** của STE dành cho Claude. Mỗi skill là một 
 
 ## Cấu trúc thư mục
 
+Mỗi skill là **một thư mục** có cấu trúc chuẩn sau:
+
+```
+ten-skill/
+├── SKILL.md              # Bắt buộc - tệp skill chính
+├── scripts/              # Tùy chọn - mã thực thi
+│   ├── process_data.py   # Ví dụ
+│   └── validate.sh       # Ví dụ
+├── references/           # Tùy chọn - tài liệu tham chiếu
+│   ├── api-guide.md      # Ví dụ
+│   └── examples/         # Ví dụ
+└── assets/               # Tùy chọn - mẫu, tài nguyên
+    └── report-template.md  # Ví dụ
+```
+
+### Giới thiệu từng thành phần
+
+| Thành phần | Bắt buộc? | Vai trò |
+|---|---|---|
+| `SKILL.md` | **Có** | Tệp chính. Đầu tệp là frontmatter (giữa hai dòng `---`) gồm `name` và `description`; Claude dựa vào `description` để quyết định khi nào dùng skill. Phần thân là quy trình, quy tắc Claude phải làm theo. |
+| `scripts/` | Không | Mã thực thi (Python, Bash...) để Claude chạy cho các bước cần tính toán chính xác hoặc lặp lại, như xử lý dữ liệu, kiểm tra định dạng. |
+| `references/` | Không | Tài liệu bổ sung, chỉ được đọc khi cần (hướng dẫn API, thư viện mẫu, ví dụ trong `examples/`). Giúp `SKILL.md` gọn, tiết kiệm bộ nhớ làm việc của Claude. |
+| `assets/` | Không | Tệp mẫu hoặc tài nguyên dùng cho sản phẩm đầu ra (mẫu báo cáo, mẫu cấu hình, hình ảnh...). |
+
+### Cấu trúc thực tế của repo này
+
 ```
 STE-Skills/
-├── README.md                          # Tài liệu này
+├── README.md
 ├── dist/                              # File .zip sẵn để tải lên Claude
 │   ├── smart-email-composer.zip
 │   ├── interview-coach.zip
 │   └── deep-research-outline.zip
-├── smart-email-composer/              # Mã nguồn đã giải nén của từng skill
-│   ├── .claude-plugin/
-│   │   └── plugin.json                # Tên và mô tả skill
-│   └── skills/
-│       └── smart-email-composer/
-│           └── SKILL.md               # Nội dung hướng dẫn chính của skill
-├── interview-coach/                   # (cấu trúc tương tự)
-└── deep-research-outline/             # (cấu trúc tương tự)
+├── docs/images/                       # Hình minh họa cho README
+├── smart-email-composer/
+│   ├── SKILL.md                       # Quy trình soạn email, bảng chỉnh giọng, checklist
+│   └── references/
+│       └── thu-vien-mau.md            # Thư viện 16 mẫu email (A1-D4)
+├── interview-coach/
+│   ├── SKILL.md                       # Quy tắc huấn luyện, thang điểm, luồng điển hình
+│   └── references/
+│       └── danh-sach-lenh.md          # Cách thực hiện chi tiết từng lệnh
+└── deep-research-outline/
+    ├── SKILL.md                       # 4 giai đoạn nghiên cứu theo dàn ý
+    └── assets/
+        ├── outline-template.yaml      # Mẫu dàn ý outline.yaml
+        └── fields-template.yaml       # Mẫu khung trường fields.yaml
 ```
 
-Bên trong file `.zip` của mỗi skill:
+Hiện chưa skill nào cần `scripts/`, nên thư mục này chưa được tạo.
+
+Bên trong file `.zip` của mỗi skill (thư mục skill nằm ngay gốc zip):
 
 ![Cấu trúc file zip của một skill](docs/images/zip-structure.svg)
-
-Hai tệp quan trọng trong mỗi skill:
-
-- `.claude-plugin/plugin.json`: khai báo tên (`name`) và mô tả (`description`) của skill.
-- `skills/<tên-skill>/SKILL.md`: nội dung hướng dẫn mà Claude đọc và làm theo. Phần đầu tệp (frontmatter giữa hai dòng `---`) gồm `name` và `description`; Claude dựa vào `description` để quyết định khi nào dùng skill.
 
 ## Hướng dẫn tải về
 
@@ -64,7 +93,7 @@ cd STE-Skills
 
 ## Hướng dẫn tải skill lên Claude
 
-> Lưu ý: giữ nguyên file `.zip`, **không giải nén** khi tải lên. Bên trong zip phải có thư mục `skills/` và `.claude-plugin/` ở ngay gốc (các file trong `dist/` đã đúng cấu trúc này).
+> Lưu ý: giữ nguyên file `.zip`, **không giải nén** khi tải lên. Bên trong zip phải có một thư mục skill ở gốc, và trong đó có `SKILL.md` (các file trong `dist/` đã đúng cấu trúc này).
 
 ![Quy trình tải skill lên Claude](docs/images/upload-flow.svg)
 
@@ -85,11 +114,11 @@ Giải nén thư mục skill (không dùng file zip) vào thư mục skills củ
 ```bash
 # Dùng cho mọi dự án (cá nhân)
 mkdir -p ~/.claude/skills
-cp -r smart-email-composer/skills/smart-email-composer ~/.claude/skills/
+cp -r smart-email-composer ~/.claude/skills/
 
 # Hoặc chỉ dùng cho một dự án
 mkdir -p .claude/skills
-cp -r smart-email-composer/skills/smart-email-composer .claude/skills/
+cp -r smart-email-composer .claude/skills/
 ```
 
 Lặp lại với `interview-coach` và `deep-research-outline` nếu cần. Khởi động lại Claude Code, rồi gõ `/` để xem skill trong danh sách.
@@ -110,17 +139,10 @@ Nêu chủ đề so sánh, ví dụ: *"So sánh các nền tảng LMS cho doanh 
 ## Cập nhật hoặc thêm skill mới
 
 1. Sửa nội dung trong `SKILL.md` của skill tương ứng (hoặc tạo thư mục mới theo đúng cấu trúc ở trên).
-2. Đóng gói lại thành file zip, đứng **bên trong** thư mục skill để `.claude-plugin/` và `skills/` nằm ở gốc zip:
+2. Đóng gói lại thành file zip, đứng ở thư mục gốc repo để thư mục skill nằm ở gốc zip:
 
 ```bash
-cd smart-email-composer
-zip -r ../dist/smart-email-composer.zip .claude-plugin skills
+zip -r dist/smart-email-composer.zip smart-email-composer
 ```
 
 3. Tải bản zip mới lên Claude theo hướng dẫn ở trên (xóa bản cũ trước nếu Claude báo trùng tên).
-
-## Nguồn gốc
-
-- *Deep Research Outline* phỏng theo [Weizhena/Deep-Research-skills](https://github.com/Weizhena/Deep-Research-skills) (giấy phép MIT).
-- *Interview Coach* rút gọn từ [noamseg/interview-coach-skill](https://github.com/noamseg/interview-coach-skill).
-- *Smart Email Composer* do STE xây dựng.

@@ -23,6 +23,7 @@ Skill này chạy qua bốn giai đoạn. Mỗi giai đoạn kết thúc bằng 
 5. Ghi hai tệp trong thư mục làm việc hiện tại, dưới `./{topic_slug}/`:
    - `outline.yaml`: `topic`, `items` (danh sách {name, category, description}), `execution` ({batch_size, items_per_agent, output_dir: ./results}).
    - `fields.yaml`: các nhóm trường, mỗi trường gồm `name`, `description`, `detail_level` (brief/moderate/detailed), kèm danh sách `uncertain` còn trống.
+   Có thể lấy mẫu khởi đầu từ `assets/outline-template.yaml` và `assets/fields-template.yaml`.
 6. Cho người dùng xem cả hai tệp để xác nhận trước khi tiếp tục.
 
 ## Giai đoạn 2 — Thêm đối tượng hoặc trường (tùy chọn, lặp lại được)
