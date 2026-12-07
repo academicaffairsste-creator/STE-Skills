@@ -28,7 +28,12 @@ NUM_RE = re.compile(r"\d[\d.,]*\d|\d")
 EN_DATE_RE = re.compile(r"\b(" + "|".join(MONTHS) + r")\s+(\d{1,2}),?\s+(\d{4})", re.I)
 EN_DATE2_RE = re.compile(r"\b(\d{1,2})\s+(" + "|".join(MONTHS) + r"),?\s+(\d{4})", re.I)
 HEADING_RE = re.compile(r"^\s*((ARTICLE|Article|SECTION|Section|CLAUSE|Clause|ĐIỀU|Điều|MỤC|Mục)\s+[\dIVXLC]+|\d{1,2}(\.\d{1,2}){0,2}\.?\s)")
-EN_WORD_RE = re.compile(r"\b[A-Za-z]{3,}\b")
+EN_WORD_RE = re.compile(r"\b[A-Za-z]{2,}\b")
+# Hư từ tiếng Anh gần như không trùng với tiếng Việt không dấu: dùng để phát hiện đoạn chưa dịch
+EN_FUNCTION = {"the", "shall", "of", "with", "which", "that", "this", "such", "from", "under", "any", "been", "have",
+               "has", "will", "would", "must", "for", "by", "or", "not", "are", "is", "be", "its", "their", "upon",
+               "within", "after", "before", "between", "and", "hereby", "herein", "thereof", "whether", "unless",
+               "at", "per", "on", "was", "were", "these", "those", "into", "than", "should", "could"}
 COMMON_KEEP = {"usd", "vnd", "eur", "sow", "nda", "llc", "ltd", "pte", "inc", "co", "jsc", "vat", "pdf", "email", "website", "online"}
 
 
@@ -53,9 +58,9 @@ def number_keys(text: str) -> Counter:
 def english_leftover(p: str, allowed: set) -> int:
     outside = re.sub(r"\([^)]*\)", " ", p)
     outside = re.sub(r"\"[^\"]*\"|“[^”]*”", " ", outside)
-    words = [w for w in EN_WORD_RE.findall(outside) if w.lower() not in allowed]
-    # Từ tiếng Việt không dấu ngắn (cho, the, ...) có thể bị đếm nhầm; chỉ tính khi chuỗi tiếng Anh dài
-    return len(words) if len(words) >= 6 else 0
+    # Chỉ đếm hư từ tiếng Anh (tên riêng, thuật ngữ gốc trong ngoặc, từ tiếng Việt không dấu không bị tính)
+    hits = [w.lower() for w in EN_WORD_RE.findall(outside) if w.lower() in EN_FUNCTION]
+    return len(hits) if len(hits) >= 2 else 0
 
 
 def main():
@@ -105,7 +110,8 @@ def main():
             n_src = len(re.findall(rf"\b{re.escape(term)}\b", src, re.I))
             if n_src == 0:
                 continue
-            n_vi = len(re.findall(re.escape(vi), tgt, re.I))
+            alts = [a.strip() for a in vi.split("/") if a.strip()]  # "nghiệm thu / chấp nhận" = 2 phương án
+            n_vi = sum(len(re.findall(re.escape(a), tgt, re.I)) for a in alts)
             if n_vi == 0:
                 errors.append(f"Thuật ngữ '{term}' xuất hiện {n_src} lần ở bản gốc nhưng bản dịch không dùng '{vi}'.")
             elif n_vi < n_src * 0.5:
@@ -115,7 +121,7 @@ def main():
     for i, p in enumerate(tp, 1):
         n = english_leftover(p, allowed)
         if n:
-            warnings.append(f"Đoạn dịch {i}: còn {n} từ tiếng Anh ngoài ngoặc - kiểm tra đoạn chưa dịch: \"{p[:70]}...\"")
+            warnings.append(f"Đoạn dịch {i}: còn {n} hư từ tiếng Anh ngoài ngoặc - kiểm tra đoạn chưa dịch: \"{p[:70]}...\"")
 
     # 4. Đoạn quá ngắn
     if len(sp) == len(tp):

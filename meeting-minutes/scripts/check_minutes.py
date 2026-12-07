@@ -12,6 +12,7 @@ Cách dùng:
     python check_minutes.py bien_ban.md
 Thoát với mã 0 nếu đạt, 1 nếu có lỗi.
 """
+import argparse
 import re
 import sys
 from datetime import datetime
@@ -44,9 +45,10 @@ def table_rows(block: str):
 
 
 def main():
-    if len(sys.argv) != 2:
-        sys.exit(__doc__)
-    text = Path(sys.argv[1]).read_text(encoding="utf-8")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("bien_ban", help="File biên bản markdown")
+    args = ap.parse_args()
+    text = Path(args.bien_ban).read_text(encoding="utf-8")
     errors, warnings = [], []
 
     for title in REQUIRED:

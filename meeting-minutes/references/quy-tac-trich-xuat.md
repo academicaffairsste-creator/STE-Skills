@@ -13,6 +13,19 @@ Một đề xuất chỉ trở thành quyết định khi **có người có th�
 
 Câu "em sẽ xem thử", "để em check" vẫn là việc cần làm, nhưng ghi đúng mức cam kết: "Kiểm tra và phản hồi về ...".
 
+### Ví dụ đúng - sai
+
+| Câu trong bản ghi | Ghi SAI | Ghi ĐÚNG |
+|---|---|---|
+| Minh: "Em nghĩ mình nên chạy thêm TikTok." (không ai phản hồi) | Quyết định: chạy thêm TikTok | Nội dung trao đổi: Minh đề xuất chạy thêm TikTok (chưa được chốt) |
+| Hùng: "Ok, duyệt 180 triệu nhưng giải ngân hai đợt." | Quyết định: duyệt 180 triệu | Quyết định: duyệt 180 triệu, giải ngân 2 đợt (100 + 80), đợt 2 chỉ khi chi phí/đơn < 45.000đ (giữ đủ điều kiện) |
+| Hùng: "Ai đó nhắn anh Phong giúp anh." Hà: "Để em nhắn." | Người phụ trách: Hùng | Người phụ trách: Hà (người tự nhận) |
+| Hùng: "Ai đó nhắn anh Phong giúp anh." (không ai nhận) | Người phụ trách: Hà (đoán vì Hà hỏi chuyện này) | Người phụ trách: Chưa rõ, đưa vào Cần xác nhận |
+| Minh: "Em gửi chị cuối tuần." (họp thứ Năm 03/12/2026) | Hạn: cuối tuần | Hạn: 04/12/2026, ghi chú "cuối tuần hiểu là thứ Sáu, cần xác nhận" |
+| Đầu buổi: chạy đến 05/02. Cuối buổi: "anh nghĩ lại, kết thúc 01/02 thôi." | Quyết định: chạy đến 05/02 | Quyết định: chạy đến 01/02 (điều chỉnh từ đề xuất ban đầu 05/02) |
+| Tuấn: "Em xin tuyển 6 thời vụ." Hùng: "Làm tờ trình, anh xem rồi tính." | Quyết định: tuyển 6 thời vụ | Việc: Tuấn làm tờ trình (hạn Chưa xác định); Vấn đề mở: tuyển thời vụ chờ duyệt |
+| "Ngân sách khoảng 18 triệu" (các chỗ khác đều nói 180 triệu) | Ghi 18 triệu | Ghi "18 triệu (cần nghe lại)" và đưa vào Cần xác nhận |
+
 ## 2. Người phụ trách
 
 - Ghi đúng họ tên như danh sách tham dự. Nếu bản ghi chỉ có tên gọi ("anh Hùng"), đối chiếu danh sách; không khớp thì giữ nguyên tên gọi.

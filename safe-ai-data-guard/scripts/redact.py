@@ -37,6 +37,8 @@ UPPER = "".join(re.escape(c) for c in _LATIN if c.isalpha() and c.isupper())
 LOWER = "".join(re.escape(c) for c in _LATIN if c.isalpha() and c.islower())
 CAP_WORD = rf"[{UPPER}][{LOWER}]*"
 TITLE_PREFIX = r"(?i:anh|chị|ông|bà|cô|chú|bác|em|KH|khách hàng|Mr\.?|Mrs\.?|Ms\.?|Miss)"
+PREFIX_WORDS = {"anh", "chị", "chi", "ông", "ong", "bà", "ba", "cô", "co", "chú", "chu", "bác", "bac", "em",
+                "mr", "mrs", "ms", "miss"}
 BANK_KW = (r"(?:STK|số tài khoản|so tai khoan|tài khoản|tai khoan|\bTK\b|account|a/c|Vietcombank|VCB|Techcombank|TCB|"
            r"BIDV|Vietinbank|Agribank|MB ?Bank|\bMB\b|ACB|VPBank|TPBank|Sacombank|HDBank|SHB|VIB|OCB|SeABank|MSB|ngân hàng|ngan hang)")
 ID_KW = r"(?:CCCD|căn cước|can cuoc|CMND|chứng minh|chung minh|số định danh|so dinh danh|ID|hộ chiếu|ho chieu|passport)"
@@ -52,8 +54,8 @@ PATTERNS = [
     ("EMAIL", re.compile(r"\b([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})\b"), 1),
     ("NGAYSINH", re.compile(rf"{DOB_KW}\s*[:\-]?\s*(\d{{1,2}}[/.-]\d{{1,2}}[/.-]\d{{2,4}}|\d{{4}})", re.I), 1),
     ("DIACHI", re.compile(rf"{ADDR_KW}\s*[:\-]\s*([^\n;|]{{6,120}})", re.I), 1),
-    ("CCCD", re.compile(rf"{ID_KW}\s*(?:số|so)?\s*[:\-]?\s*(\d{{12}}|\d{{9}}|[A-Z]\d{{7,8}})(?!\d)", re.I), 1),
-    ("MST", re.compile(rf"{TAX_KW}\s*[:\-]?\s*(\d{{10}}(?:-\d{{3}})?)(?!\d)", re.I), 1),
+    ("CCCD", re.compile(rf"{ID_KW}[^\d\n]{{0,20}}?(\d{{12}}|\d{{9}}|[A-Z]\d{{7,8}})(?!\d)", re.I), 1),
+    ("MST", re.compile(rf"{TAX_KW}[^\d\n]{{0,20}}?(\d{{10}}(?:-\d{{3}})?)(?!\d)", re.I), 1),
     ("STK", re.compile(rf"{BANK_KW}[^\d\n]{{0,30}}?(\d(?:[ .-]?\d){{5,18}})(?!\d)", re.I), 1),
     ("THE", re.compile(r"(?<!\d)(\d{4}[ -]?\d{4}[ -]?\d{4}[ -]?\d{1,7})(?!\d)"), 1),
     ("SDT", re.compile(r"(?<![\d+])((?:\+84|84|0)[ .-]?[35789]\d(?:[ .-]?\d){7})(?!\d)"), 1),
@@ -188,12 +190,13 @@ def find_spans(text: str, terms):
     for kind, variants in terms:
         gk = norm_key(kind, variants[0])
         for v in sorted(variants, key=len, reverse=True):
-            for m in re.finditer(rf"(?<![\w]){re.escape(v)}(?![\w])", text, re.I):
-                user_spans.append((m.start(), m.end(), kind, m.group(0), gk))
-            plain = strip_accents(v)
-            if plain != v:
-                for m in re.finditer(rf"(?<![\w]){re.escape(plain)}(?![\w])", text, re.I):
-                    user_spans.append((m.start(), m.end(), kind, m.group(0), gk))
+            # Biến thể có danh xưng ("chị Lan"): khớp cả cụm nhưng chỉ thay phần tên, giữ danh xưng
+            first = v.split()[0].rstrip(".").lower() if " " in v else ""
+            skip = len(v.split()[0]) + 1 if first in PREFIX_WORDS else 0
+            for cand in {v, strip_accents(v)}:
+                for m in re.finditer(rf"(?<![\w]){re.escape(cand)}(?![\w])", text, re.I):
+                    start = m.start() + skip
+                    user_spans.append((start, m.end(), kind, text[start:m.end()], gk))
     for prio, (kind, rx, grp) in enumerate(PATTERNS):
         for m in rx.finditer(text):
             val = m.group(grp).strip().rstrip(".,")
@@ -203,8 +206,14 @@ def find_spans(text: str, terms):
                 continue
             start = m.start(grp)
             spans.append((start, start + len(val), kind, val, None))
-    # Giải quyết chồng lấn: danh sách người dùng ưu tiên tuyệt đối;
-    # sau đó span bắt đầu sớm hơn / dài hơn được giữ.
+    # Giải quyết chồng lấn:
+    # 1) Tên riêng người dùng khai báo được ưu tiên tuyệt đối.
+    # 2) GIU (giữ nguyên) chỉ chặn vùng tự động nằm gọn trong nó (ví dụ "Hà Nội" bị nhận nhầm là tên),
+    #    không chặn vùng lớn hơn chứa nó (ví dụ cả dòng địa chỉ có chữ "Hà Nội").
+    # 3) Vùng tự động: bắt đầu sớm hơn / dài hơn được giữ.
+    keep_spans = [s for s in user_spans if s[2] == "GIU"]
+    user_spans = [s for s in user_spans if s[2] != "GIU"]
+    spans = [s for s in spans if not any(k[0] <= s[0] and s[1] <= k[1] for k in keep_spans)]
     result = []
 
     def free(s):
@@ -243,15 +252,35 @@ def column_kind(header: str):
     return None
 
 
-def redact_rows(rows, mapper, terms, stats):
+KEEP = "__GIU__"
+
+
+def redact_rows(rows, mapper, terms, stats, keep_cols=(), col_types=None):
+    """keep_cols: tên cột giữ nguyên (không quét). col_types: {tên cột: loại} ép ẩn toàn bộ cột theo loại."""
     if not rows:
         return rows, []
-    kinds = [column_kind(h or "") for h in rows[0]]
+    col_types = col_types or {}
+    norm = lambda h: strip_accents(str(h or "")).strip().casefold()
+    keep = {norm(k) for k in keep_cols}
+    forced = {norm(k): v for k, v in col_types.items()}
+    kinds = []
+    for h in rows[0]:
+        if norm(h) in keep:
+            kinds.append(KEEP)
+        elif norm(h) in forced:
+            kinds.append(forced[norm(h)])
+        else:
+            kinds.append(column_kind(str(h or "")))
     out = [list(rows[0])]
     for r in rows[1:]:
-        out.append([redact_text(str(c) if c is not None else "", mapper, terms, stats, kinds[i] if i < len(kinds) else None)
-                    for i, c in enumerate(r)])
-    return out, [(rows[0][i], k) for i, k in enumerate(kinds) if k]
+        new = []
+        for i, c in enumerate(r):
+            k = kinds[i] if i < len(kinds) else None
+            val = str(c) if c is not None else ""
+            new.append(val if k == KEEP else redact_text(val, mapper, terms, stats, k))
+        out.append(new)
+    info = [(rows[0][i], "GIỮ NGUYÊN" if k == KEEP else k) for i, k in enumerate(kinds) if k]
+    return out, info
 
 
 def read_input(path: Path):
@@ -310,6 +339,9 @@ def main():
     ap.add_argument("--terms", help="File danh sách tên riêng cần ẩn (khách hàng, công ty, dự án...)")
     ap.add_argument("--map", help="Bảng đối chiếu có sẵn để dùng lại mã cũ (giữ mã nhất quán giữa nhiều file)")
     ap.add_argument("-o", "--outdir", help="Thư mục ghi kết quả (mặc định: cùng thư mục file gốc)")
+    ap.add_argument("--keep-cols", default="", help="Bảng: các cột giữ nguyên, cách nhau dấu phẩy (ví dụ \"Doanh số,Sản phẩm\")")
+    ap.add_argument("--col-type", action="append", default=[],
+                    help="Bảng: ép ẩn toàn bộ một cột theo loại, dạng \"Tên cột=LOAI\" (ví dụ \"Mã KH=MAKH\"); dùng nhiều lần được")
     ap.add_argument("--preview", action="store_true", help="Chỉ thống kê, không ghi file")
     ap.add_argument("--scan-only", action="store_true", help="Quét dữ liệu nhạy cảm còn sót, không sửa")
     args = ap.parse_args()
@@ -338,7 +370,14 @@ def main():
         if kind == "text":
             outputs.append((name, kind, redact_text(content, mapper, terms, stats)))
         else:
-            rows, cols = redact_rows(content, mapper, terms, stats)
+            keep_cols = [c.strip() for c in args.keep_cols.split(",") if c.strip()]
+            col_types = {}
+            for spec in args.col_type:
+                if "=" not in spec:
+                    sys.exit(f"--col-type phải có dạng \"Tên cột=LOAI\": {spec}")
+                col, kind = spec.rsplit("=", 1)
+                col_types[col.strip()] = re.sub(r"[^A-Z]", "", strip_accents(kind).upper()) or "KHAC"
+            rows, cols = redact_rows(content, mapper, terms, stats, keep_cols, col_types)
             outputs.append((name, kind, rows))
             col_info += [(name, h, k) for h, k in cols]
 
@@ -351,7 +390,8 @@ def main():
     if not stats:
         print("- Không phát hiện mục nào. Kiểm tra lại bằng mắt và bổ sung danh sách tên riêng (--terms) nếu cần.")
     for name, h, k in col_info:
-        print(f"- Cột '{h}'{' (sheet ' + name + ')' if name else ''}: ẩn danh toàn bộ theo loại {k}")
+        action = "giữ nguyên, không quét" if k == "GIỮ NGUYÊN" else f"ẩn danh toàn bộ theo loại {k}"
+        print(f"- Cột '{h}'{' (sheet ' + name + ')' if name else ''}: {action}")
     if stats.get("BIMAT"):
         print("CẢNH BÁO: tài liệu chứa mật khẩu/OTP/khoá bí mật. Loại bỏ hẳn khỏi tài liệu, không chỉ che.")
 
