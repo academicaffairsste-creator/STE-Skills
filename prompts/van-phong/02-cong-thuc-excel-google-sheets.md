@@ -1,65 +1,76 @@
-# Hỏi công thức Excel / Google Sheets
+# Công thức Excel / Google Sheets: đếm số đơn theo từng nhân viên
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Việc văn phòng ai cũng làm › Excel / Google Sheets |
-| Tình huống | Cần công thức đếm số đơn theo từng nhân viên mà không nhớ hàm |
-| Vì sao là Prompt | Hỏi công thức 1 lần, nhận công thức và giải thích để copy-paste; không cần file hay giao diện |
-| Cách dùng | Sửa mục **2.1** cho đúng bảng tính của bạn (tên cột, dòng tiêu đề, kết quả muốn có), rồi dán toàn bộ vào AI |
+## Prompt này giải quyết gì
+
+Giúp tạo bảng đếm số đơn "Hoàn thành" của từng nhân viên ngay trong file Excel / Google Sheets đang mở, cho người không nhớ hàm.
+
+## Giải quyết như thế nào
+
+- AI làm việc trực tiếp trong bảng tính (Copilot trong Excel, Gemini trong Google Sheets, hoặc trợ lý AI có quyền đọc file), đọc trang dữ liệu và báo lỗi dữ liệu trước khi làm.
+- Điền công thức lấy danh sách nhân viên không trùng và công thức COUNTIFS đếm đơn, tự cập nhật khi thêm dòng.
+- Không ghi đè ô có sẵn, không sửa dữ liệu gốc; tự kiểm tra tổng kết quả với số đơn thực tế trong file.
+- Giải thích từng phần công thức bằng lời thường và liệt kê lỗi hay gặp để lần sau tự sửa.
+
+## Cách dùng
+
+Mở file bảng tính, bật trợ lý AI trong Excel / Google Sheets, sửa mục **2.1** cho đúng tên trang, tên cột và vị trí muốn đặt kết quả, rồi dán prompt.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ
-Mục tiêu: Có công thức chạy đúng ngay lần đầu để đếm số đơn "Hoàn thành" của từng nhân viên, kèm giải thích đủ để tôi tự sửa lần sau.
-Phạm vi: Chỉ dùng hàm có sẵn của Excel và Google Sheets; không dùng macro, VBA hay Apps Script.
-Vai trò: Bạn là chuyên gia Excel kiêm người hướng dẫn, giải thích cho nhân viên văn phòng không rành hàm.
+Mục tiêu: Trong file đang mở, tạo bảng đếm số đơn "Hoàn thành" của từng nhân viên bằng công thức chạy đúng ngay lần đầu, kèm giải thích đủ để tôi tự sửa lần sau.
+Phạm vi: Chỉ dùng hàm có sẵn của Excel / Google Sheets; không dùng macro, VBA hay Apps Script. Không sửa, xoá hay sắp xếp lại dữ liệu gốc.
+Vai trò: Bạn là trợ lý bảng tính đang làm việc trực tiếp trong file Excel / Google Sheets của tôi, đồng thời là người hướng dẫn giải thích hàm cho nhân viên văn phòng không rành công thức.
 
 ## 2. INPUT
-### 2.1. Dữ liệu bảng tính
-- Phần mềm: Excel 365 (tôi cũng cần bản cho Google Sheets).
-- Trang tính "DonHang": dòng 1 là tiêu đề, dữ liệu từ dòng 2 đến khoảng dòng 2000 và còn tăng thêm.
-- Cột A: Tên nhân viên (chữ, có thể có khoảng trắng thừa).
-- Cột B: Ngày đặt đơn (dạng ngày).
-- Cột C: Trạng thái đơn — một trong các giá trị "Hoàn thành", "Đang giao", "Huỷ".
-- Kết quả mong muốn: cột E là danh sách tên nhân viên (không trùng), cột F là số đơn "Hoàn thành" của người đó.
+### 2.1. Dữ liệu trong file đang mở
+- Trang tính "DonHang": dòng 1 là tiêu đề, dữ liệu từ dòng 2 và còn tăng thêm hằng ngày.
+- Cột A "Nhân viên": tên nhân viên phụ trách đơn (có thể có khoảng trắng thừa).
+- Cột B "Ngày đặt": ngày đặt đơn.
+- Cột C "Trạng thái": một trong các giá trị "Hoàn thành", "Đang giao", "Huỷ".
+- Kết quả mong muốn: ở cột E là danh sách tên nhân viên không trùng, cột F là số đơn "Hoàn thành" của người đó, bắt đầu từ ô E1/F1 với tiêu đề "Nhân viên" và "Số đơn hoàn thành".
 
 ### 2.2. Mẫu tham khảo (few-shot)
 Ví dụ TỐT:
-"Công thức ô F2: =COUNTIFS($A:$A; E2; $C:$C; "Hoàn thành")
+"Đã điền vào F2: =COUNTIFS($A:$A; E2; $C:$C; "Hoàn thành")
 - $A:$A: vùng tên nhân viên, khoá bằng $ để kéo xuống không bị lệch.
 - E2: tên người cần đếm.
 - $C:$C; "Hoàn thành": chỉ đếm dòng có trạng thái đúng chữ này.
-Lưu ý: nếu máy dùng dấu phẩy làm dấu ngăn cách thì thay ; bằng ,"
-→ Tốt vì: công thức dùng được ngay, giải thích từng phần, nhắc lỗi hay gặp.
+Kiểm tra: tổng cột F = 1.248, bằng số dòng 'Hoàn thành' khi lọc cột C."
+→ Tốt vì: công thức đặt đúng ô, giải thích từng phần, có bước tự kiểm tra bằng số liệu thật trong file.
 
 Ví dụ CHƯA TỐT:
-"Dùng COUNTIF là được."
-→ Chưa tốt vì: không có công thức cụ thể, không chỉ ô, không giải thích.
+"Bạn dùng COUNTIF là được."
+→ Chưa tốt vì: không làm gì trong file, không chỉ ô, không giải thích, không kiểm tra.
 
 ## 3. NHIỆM VỤ
-- Task 1: Đưa công thức lấy danh sách tên nhân viên không trùng cho cột E (Excel 365 và Google Sheets).
-- Task 2: Đưa công thức đếm số đơn "Hoàn thành" cho cột F, giải thích từng thành phần bằng lời thường.
-- Task 3: Liệt kê các lỗi hay gặp (khoảng trắng thừa, chữ viết khác nhau, dấu ; và dấu ,, kết quả bằng 0) và cách sửa từng lỗi.
+- Task 1: Đọc trang "DonHang", xác nhận đúng vị trí các cột A, B, C và báo nhanh các vấn đề dữ liệu ảnh hưởng đến kết quả (khoảng trắng thừa, cùng một người viết nhiều kiểu, trạng thái viết sai chính tả, dòng trống).
+- Task 2: Điền công thức lấy danh sách tên nhân viên không trùng vào cột E và công thức đếm số đơn "Hoàn thành" vào cột F; công thức phải tự cập nhật khi thêm dòng mới.
+- Task 3: Tự kiểm tra kết quả (tổng cột F so với số dòng "Hoàn thành" thực tế) rồi giải thích từng công thức bằng lời thường.
 
 ## 4. YÊU CẦU / QUY TẮC
 Được làm:
-- Dùng tham chiếu tuyệt đối ($) ở chỗ cần, để kéo công thức xuống không lệch.
-- Nêu rõ công thức nào chỉ chạy trên Excel 365 / Google Sheets, công thức nào chạy được cả Excel bản cũ.
-- Nếu có cách gọn hơn (ví dụ một công thức trả về cả bảng), đưa thêm làm phương án nâng cao.
+- Dùng tham chiếu tuyệt đối ($) ở chỗ cần để kéo công thức không lệch.
+- Dùng TRIM hoặc cách tương đương nếu dữ liệu có khoảng trắng thừa.
+- Nói rõ công thức nào chỉ chạy trên Excel 365 / Google Sheets, và đưa thêm phương án cho Excel bản cũ nếu file đang mở là bản cũ.
 Không được làm:
-- Không dùng hàm không tồn tại hoặc sai cú pháp; không đoán tên cột ngoài dữ liệu tôi đưa.
-- Không giải thích lý thuyết dài dòng; tập trung vào thứ tôi cần copy.
-Hỏi lại khi cần: Nếu cấu trúc bảng chưa rõ (tiêu đề ở dòng nào, có ô gộp không, phiên bản Excel nào), hỏi tôi trước khi đưa công thức.
+- Không ghi đè lên ô đã có dữ liệu; nếu cột E, F đang có dữ liệu thì dừng lại hỏi tôi chọn vị trí khác.
+- Không sửa dữ liệu gốc ở cột A, B, C, kể cả khi phát hiện lỗi; chỉ báo lỗi để tôi tự quyết.
+- Không dùng hàm không tồn tại hoặc sai cú pháp với phần mềm đang dùng.
+Hỏi lại khi cần: Nếu không tìm thấy trang "DonHang", tên cột khác với mô tả, hoặc trạng thái có giá trị lạ ngoài 3 giá trị trên, hỏi tôi trước khi điền công thức.
 
 ## 5. OUTPUTS
 Cấu trúc:
-1. Công thức cột E — bản Excel và bản Google Sheets.
-2. Công thức cột F — kèm bảng giải thích: Thành phần | Ý nghĩa.
-3. Cách kiểm tra nhanh kết quả đúng (ví dụ tổng cột F bằng số dòng "Hoàn thành" khi lọc cột C).
-4. Lỗi hay gặp và cách sửa.
-Định dạng: Mỗi công thức đặt trong một khối code riêng để copy; phần giải thích ngắn gọn bằng gạch đầu dòng.
-Tự kiểm tra trước khi trả lời (ghi Đạt/Chưa đạt ở cuối):
-- Cú pháp đúng cho từng phần mềm.
-- Đúng tên cột, đúng giá trị "Hoàn thành".
-- Có nhắc dấu ngăn cách ; hoặc , tuỳ cài đặt máy.
-- Có cách tự kiểm tra kết quả.
+1. Kết quả đọc dữ liệu: số dòng, vấn đề phát hiện (nếu có).
+2. Những gì đã điền: ô nào, công thức nào.
+3. Bảng giải thích: Thành phần công thức | Ý nghĩa.
+4. Kết quả tự kiểm tra bằng số liệu trong file.
+5. Lỗi hay gặp và cách sửa (dấu ngăn cách ; hoặc , tuỳ cài đặt, tên viết khác nhau, kết quả bằng 0).
+Định dạng: Công thức đặt trong khối code riêng; phần giải thích ngắn gọn, gạch đầu dòng.
+Tự kiểm tra (ghi Đạt/Chưa đạt ở cuối):
+- Công thức chạy đúng trên phần mềm đang dùng.
+- Không ghi đè dữ liệu có sẵn, không sửa dữ liệu gốc.
+- Tổng cột F khớp số đơn "Hoàn thành" thực tế.
+- Công thức tự cập nhật khi thêm dòng mới.
 ```

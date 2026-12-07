@@ -1,11 +1,21 @@
 # Tóm tắt tài liệu dài theo vai trò của mình
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Việc văn phòng ai cũng làm › Tóm tắt tài liệu dài |
-| Tình huống | Nhận file quy chế 40 trang, cần biết điều gì liên quan đến mình |
-| Vì sao là Prompt | Dán hoặc tải tài liệu kèm 1 câu lệnh có vai trò; không cần mẫu đầu ra cố định |
-| Cách dùng | Tải file quy chế lên (PDF/Word) hoặc dán nội dung, sửa mục **2.1** theo vị trí của bạn, rồi dán prompt |
+## Prompt này giải quyết gì
+
+Giúp đọc nhanh một tài liệu dài (ví dụ quy chế công ty 40 trang) và chỉ lấy ra những điều ảnh hưởng trực tiếp đến vị trí của bạn.
+
+## Giải quyết như thế nào
+
+- Bạn khai báo vị trí và các chủ đề quan tâm; AI đóng vai chuyên viên nhân sự - pháp chế lọc điều khoản liên quan.
+- Mỗi ý tóm tắt 1-2 câu, kèm Điều/Khoản và số trang để bạn tự mở bản gốc đối chiếu.
+- AI rà lại lần hai (double check) với câu gốc, bỏ ý không có căn cứ; chủ đề không có quy định thì ghi rõ.
+- Kết quả gồm 3 điều quan trọng nhất, bảng chi tiết, việc cần làm ngay và điểm nên hỏi lại phòng Nhân sự.
+
+## Cách dùng
+
+Tải file tài liệu lên (PDF/Word) hoặc dán nội dung, sửa mục **2.1** theo vị trí và mối quan tâm của bạn, rồi dán prompt.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ

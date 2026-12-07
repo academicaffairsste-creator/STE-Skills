@@ -1,11 +1,21 @@
 # Viết tin nhắn khó nói (nhắc deadline đồng nghiệp)
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Việc văn phòng ai cũng làm › Viết tin nhắn khó nói |
-| Tình huống | Cần nhắc đồng nghiệp trễ deadline mà không mất lòng |
-| Vì sao là Prompt | Một tin nhắn ngắn, mỗi lần một hoàn cảnh; câu lệnh là đủ |
-| Cách dùng | Sửa mục **2.1** cho đúng người, việc, hạn mới; dán prompt vào AI |
+## Prompt này giải quyết gì
+
+Giúp viết tin nhắn cho những chuyện khó mở lời nơi công sở, ví dụ nhắc đồng nghiệp đã trễ deadline mà không làm mất lòng.
+
+## Giải quyết như thế nào
+
+- AI dùng thông tin về người nhận, cách xưng hô, việc đang chờ và lý do cần gấp để chọn giọng phù hợp.
+- Tin nhắn đi theo trình tự: mở lời mềm → nêu việc → lý do → hạn mới cụ thể → đề nghị hỗ trợ → cảm ơn.
+- Không trách móc, không nhắc chuyện báo sếp, mỗi tin dưới 60 chữ.
+- Đưa 3 bản: tin chính, bản ngắn, và tin nhắc lần hai nếu đến hạn mới vẫn chưa nhận được.
+
+## Cách dùng
+
+Sửa mục **2.1** cho đúng người nhận, cách xưng hô, việc và hạn mới, rồi dán prompt.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ

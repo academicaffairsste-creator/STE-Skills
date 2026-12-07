@@ -1,12 +1,21 @@
 # Tóm tắt tài liệu trước giờ học
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Sinh viên › Tóm tắt tài liệu trước giờ học |
-| Tình huống | Thầy giao đọc trước 1 chương 40 trang |
-| Vì sao là Prompt | Dán 1 chương vào AI, không cần mẫu cố định |
-| Lưu ý | AI chỉ hỗ trợ; bạn vẫn phải tự đọc hiểu là chính |
-| Cách dùng | Tải file chương sách (PDF/Word) hoặc dán nội dung, sửa mục **2.1**, rồi dán prompt |
+## Prompt này giải quyết gì
+
+Giúp sinh viên nắm khung chính của một chương sách dài trước buổi học: 5 khái niệm chính, ví dụ đời thường và câu hỏi nên hỏi thầy.
+
+## Giải quyết như thế nào
+
+- AI đóng vai trợ giảng, đọc chương tài liệu đính kèm và tóm tắt chương trong 3 câu.
+- Mỗi khái niệm có số trang, giải thích 1-2 câu và 1 ví dụ gần gũi để dễ nhớ.
+- Đề xuất 3 câu hỏi cho thầy và gợi ý đoạn nào đọc kỹ, đoạn nào đọc lướt.
+- AI chỉ hỗ trợ định hướng; bạn vẫn phải tự đọc hiểu chương gốc.
+
+## Cách dùng
+
+Tải file chương sách (PDF/Word) hoặc dán nội dung, sửa mục **2.1** theo môn học, rồi dán prompt.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ

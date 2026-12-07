@@ -1,12 +1,21 @@
 # Research — tìm tài liệu nghiên cứu cho tiểu luận
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Sinh viên › Research |
-| Tình huống | Làm tiểu luận về hành vi mua sắm Gen Z, không biết bắt đầu từ đâu |
-| Vì sao là Prompt | Cần AI có tìm kiếm web, hỏi 1 lần cho mỗi đề tài; copy-paste câu lệnh là đủ |
-| Lưu ý | Bật chế độ tìm kiếm web (web search / deep research) trước khi dán. AI chỉ giúp tìm điểm xuất phát; sinh viên phải tự đọc và nghiên cứu thêm |
-| Cách dùng | Sửa mục **2.1** theo đề tài và yêu cầu của trường, rồi dán prompt |
+## Prompt này giải quyết gì
+
+Giúp sinh viên tìm điểm xuất phát cho tiểu luận: 5 nghiên cứu đáng tin cậy, đúng giai đoạn, có link thật, và hướng dẫn tự tải bản đầy đủ để tổng hợp.
+
+## Giải quyết như thế nào
+
+- AI đóng vai thủ thư nghiên cứu, dùng tìm kiếm web để tìm nguồn học thuật theo đề tài, năm xuất bản và chuẩn trích dẫn của trường.
+- Mỗi nguồn có trích dẫn đúng chuẩn, link/DOI, phương pháp và 1 câu kết luận chính; không đủ nguồn đạt chuẩn thì nói rõ, không bịa cho đủ.
+- Hướng dẫn nơi tìm và cách tải bản đầy đủ hợp pháp (khi nào cần đăng ký tài khoản), kèm bảng so sánh và từ khoá tìm thêm.
+- Không viết tiểu luận thay; sinh viên vẫn phải tự đọc và nghiên cứu thêm.
+
+## Cách dùng
+
+Bật chế độ tìm kiếm web (web search / deep research), sửa mục **2.1** theo đề tài và chuẩn trích dẫn của trường, rồi dán prompt.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ

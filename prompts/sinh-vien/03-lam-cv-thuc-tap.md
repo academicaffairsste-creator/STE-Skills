@@ -1,11 +1,21 @@
 # Làm CV thực tập khi chưa có kinh nghiệm đi làm
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Sinh viên › Làm CV |
-| Tình huống | Ứng tuyển thực tập Marketing, chưa có kinh nghiệm đi làm |
-| Vì sao là Prompt | Làm 1 lần cho mỗi vị trí ứng tuyển; không cần file hay mẫu cố định |
-| Cách dùng | Dán JD vào mục **2.2**, điền hoạt động của bạn vào mục **2.1** (hoặc dán CV bạn đã tự viết), rồi dán prompt |
+## Prompt này giải quyết gì
+
+Giúp sinh viên chưa có kinh nghiệm đi làm biến hoạt động câu lạc bộ, sự kiện, đồ án thành phần kinh nghiệm trong CV, khớp với JD vị trí thực tập.
+
+## Giải quyết như thế nào
+
+- AI đóng vai chuyên viên tuyển dụng, rút từ khoá quan trọng trong JD.
+- Viết 4 gạch đầu dòng theo công thức: động từ mạnh + việc đã làm + kỹ năng/công cụ + kết quả có số liệu.
+- Nếu đã có CV tự viết, AI chỉ ra 3 điểm cần sửa nhất và viết lại; nếu chưa có, gợi ý bố cục CV thực tập.
+- Không bịa kinh nghiệm hay con số; thiếu số liệu thì để trống và nhắc bạn bổ sung.
+
+## Cách dùng
+
+Điền hoạt động của bạn vào mục **2.1** (hoặc dán CV đã tự viết), dán JD vào mục **2.2**, rồi dán prompt.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ

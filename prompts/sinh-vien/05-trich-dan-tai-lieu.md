@@ -1,12 +1,21 @@
 # Trích dẫn tài liệu theo chuẩn APA / IEEE / Vancouver
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Sinh viên › Trích dẫn tài liệu |
-| Tình huống | Trường yêu cầu trích dẫn chuẩn APA, IEEE hoặc Vancouver |
-| Vì sao là Prompt | Chuyển danh sách nguồn sang chuẩn bằng 1 câu lệnh |
-| Lưu ý | Luôn kiểm lại link thật; AI có thể bịa nguồn hoặc thông tin xuất bản |
-| Cách dùng | Chọn chuẩn trích dẫn ở mục **2.1**, dán danh sách nguồn vào mục **2.2**, rồi dán prompt |
+## Prompt này giải quyết gì
+
+Giúp chuyển danh sách nguồn tham khảo sang đúng chuẩn trích dẫn trường yêu cầu (APA 7, IEEE hoặc Vancouver) và chỉ ra nguồn nào thiếu thông tin.
+
+## Giải quyết như thế nào
+
+- AI đóng vai biên tập viên học thuật, xác định loại từng nguồn rồi định dạng và sắp xếp đúng quy tắc của chuẩn.
+- Chỗ thiếu được đánh dấu "THIẾU: ..." thay vì tự điền; không thêm, không bớt nguồn.
+- Kèm bảng kiểm tra từng nguồn và ví dụ trích dẫn trong bài.
+- AI có thể bịa thông tin xuất bản, nên luôn mở lại từng link/DOI để xác nhận trước khi nộp.
+
+## Cách dùng
+
+Chọn chuẩn trích dẫn ở mục **2.1**, dán danh sách nguồn vào mục **2.2**, rồi dán prompt.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ

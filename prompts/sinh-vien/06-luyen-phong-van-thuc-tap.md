@@ -1,11 +1,21 @@
 # Luyện phỏng vấn thực tập (AI nhập vai HR)
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Sinh viên › Luyện phỏng vấn thực tập |
-| Tình huống | Mai phỏng vấn, sợ bí câu hỏi |
-| Vì sao là Prompt | Nhập vai hỏi đáp qua chat, mỗi lần một vị trí; câu lệnh nhập vai là đủ |
-| Cách dùng | Sửa mục **2.1** theo công ty và vị trí của bạn, dán JD nếu có, rồi dán prompt. Dùng được trên ChatGPT, Claude, Gemini; có thể bật chế độ giọng nói để luyện nói |
+## Prompt này giải quyết gì
+
+Giúp sinh viên luyện một buổi phỏng vấn thử sát thực tế trước buổi phỏng vấn thật, để không bị bí câu hỏi.
+
+## Giải quyết như thế nào
+
+- AI nhập vai HR của công ty, hỏi từng câu một và dừng chờ bạn trả lời.
+- Sau mỗi câu trả lời, AI chấm điểm /5, khen điểm làm tốt và chỉ 1 điểm cần sửa quan trọng nhất (gợi ý cấu trúc STAR).
+- Gõ "gợi ý" để nhận dàn ý, gõ "kết thúc" để nhận bảng tổng kết, câu trả lời mẫu cho câu làm kém nhất và câu hỏi nên hỏi lại nhà tuyển dụng.
+- Không bịa thông tin nội bộ của công ty, không hỏi câu riêng tư hay phân biệt đối xử.
+
+## Cách dùng
+
+Sửa mục **2.1** theo công ty và vị trí, dán JD nếu có, rồi dán prompt. Có thể bật chế độ giọng nói để luyện nói.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ

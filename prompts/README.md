@@ -1,13 +1,13 @@
 # Bộ prompt "AI Văn phòng"
 
-Thư mục này chứa các **prompt riêng lẻ**, mỗi file giải quyết một tình huống cụ thể. Các tình huống lấy từ những nhánh trong sơ đồ "AI Văn phòng" được đánh dấu (cờ hoặc nguyên tử) và có hình thức triển khai là **Prompt**: việc làm một lần, chỉ cần một câu lệnh tốt, không cần file mẫu, skill hay web app.
+Thư mục này chứa các **prompt riêng lẻ**, mỗi file giải quyết một tình huống cụ thể của người đi làm và sinh viên. Đây là những việc làm một lần, chỉ cần một câu lệnh tốt là ra kết quả, không cần file mẫu, skill hay web app.
 
 ## Danh sách prompt
 
 | Nhóm | File | Tình huống |
 |---|---|---|
 | Việc văn phòng ai cũng làm | [`van-phong/01-viet-tra-loi-email-khieu-nai.md`](van-phong/01-viet-tra-loi-email-khieu-nai.md) | Khách phàn nàn giao trễ hoặc đánh giá xấu trên Google Maps |
-| | [`van-phong/02-cong-thuc-excel-google-sheets.md`](van-phong/02-cong-thuc-excel-google-sheets.md) | Cần công thức đếm số đơn theo từng nhân viên |
+| | [`van-phong/02-cong-thuc-excel-google-sheets.md`](van-phong/02-cong-thuc-excel-google-sheets.md) | Đếm số đơn theo từng nhân viên ngay trong file Excel / Google Sheets đang mở (dùng trợ lý AI trong bảng tính) |
 | | [`van-phong/03-tom-tat-tai-lieu-dai.md`](van-phong/03-tom-tat-tai-lieu-dai.md) | Quy chế 40 trang, cần biết điều gì liên quan đến mình |
 | | [`van-phong/04-viet-tin-nhan-kho-noi.md`](van-phong/04-viet-tin-nhan-kho-noi.md) | Nhắc đồng nghiệp trễ deadline mà không mất lòng |
 | Sinh viên | [`sinh-vien/01-research-tim-tai-lieu.md`](sinh-vien/01-research-tim-tai-lieu.md) | Tìm nghiên cứu cho tiểu luận (cần AI có tìm kiếm web) |
@@ -23,7 +23,7 @@ Thư mục này chứa các **prompt riêng lẻ**, mỗi file giải quyết m�
 
 Mỗi file gồm 2 phần:
 
-1. **Bảng thông tin** ở đầu file: nhánh trong sơ đồ, tình huống, vì sao chọn hình thức Prompt, lưu ý và cách dùng.
+1. **Phần mô tả** ở đầu file: *Prompt này giải quyết gì*, *Giải quyết như thế nào* và *Cách dùng*.
 2. **Khối prompt** (trong khung code, bấm nút copy trên GitHub để sao chép), viết theo 5 phần chuẩn:
 
 | Phần | Nội dung |

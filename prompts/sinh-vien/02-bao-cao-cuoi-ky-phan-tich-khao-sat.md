@@ -1,12 +1,21 @@
 # Báo cáo cuối kỳ — gợi ý phân tích dữ liệu khảo sát
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Sinh viên › Báo cáo cuối kỳ |
-| Tình huống | Có dữ liệu khảo sát 200 người, không biết viết phần phân tích |
-| Vì sao là Prompt | AI chỉ gợi ý phát hiện và loại biểu đồ, sinh viên tự viết lại; làm 1 lần cho mỗi bài |
-| Lưu ý | Chỉ dùng để tham khảo. Hãy tự dùng kiến thức để viết; bài bị quét đạo văn/AI là mất công cả học kỳ |
-| Cách dùng | Tải file khảo sát (Excel/CSV) lên hoặc dán bảng số liệu, sửa mục **2.1**, rồi dán prompt |
+## Prompt này giải quyết gì
+
+Giúp sinh viên có dữ liệu khảo sát nhưng chưa biết viết phần phân tích: AI gợi ý 5 phát hiện đáng chú ý và loại biểu đồ nên dùng, sinh viên tự viết lại bằng lời mình.
+
+## Giải quyết như thế nào
+
+- AI đóng vai giảng viên hướng dẫn, kiểm tra chất lượng dữ liệu rồi tính thống kê mô tả và bảng chéo.
+- Mỗi phát hiện có con số căn cứ, cột dữ liệu đã dùng, biểu đồ gợi ý và câu hỏi gợi mở để sinh viên tự bàn luận.
+- Không viết đoạn văn phân tích hay kết luận để nộp, không bịa số, không suy diễn nhân quả sai.
+- Chỉ để tham khảo: hãy tự viết bằng kiến thức của mình; bài bị quét đạo văn/AI là mất công cả học kỳ.
+
+## Cách dùng
+
+Tải file khảo sát (Excel/CSV) lên hoặc dán bảng số liệu, sửa mục **2.1** và **2.2** theo bộ câu hỏi của bạn, rồi dán prompt.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ

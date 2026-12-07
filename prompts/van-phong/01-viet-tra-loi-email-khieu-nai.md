@@ -1,11 +1,21 @@
 # Viết và trả lời email khiếu nại / phản hồi đánh giá xấu
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Việc văn phòng ai cũng làm › Viết và trả lời email |
-| Tình huống | Khách phàn nàn giao hàng trễ, hoặc để lại đánh giá xấu trên Google Maps; không biết viết sao cho khéo |
-| Vì sao là Prompt | Việc làm 1 lần, dán tình huống là ra bản nháp; không cần file hay mẫu cố định |
-| Cách dùng | Sửa mục **2.1 Dữ liệu tình huống** cho đúng trường hợp của bạn, giữ nguyên các phần còn lại, rồi dán toàn bộ vào AI |
+## Prompt này giải quyết gì
+
+Giúp viết phản hồi khéo léo khi khách hàng không hài lòng: email xin lỗi vì giao hàng trễ, hoặc câu trả lời công khai cho đánh giá xấu trên Google Maps. Mục tiêu là xoa dịu khách, giữ uy tín và giữ được khách quay lại.
+
+## Giải quyết như thế nào
+
+- AI đóng vai chuyên viên chăm sóc khách hàng, đọc sự việc và lời phàn nàn để xác định cảm xúc của khách.
+- Viết theo trình tự chuẩn: cảm ơn → xin lỗi cụ thể → nguyên nhân ngắn → cách khắc phục → mời quay lại.
+- Chỉ dùng mức đền bù bạn cho phép, không đổ lỗi, không bịa chi tiết, mỗi bản dưới 120 chữ.
+- Đưa 2 phương án (chuẩn mực và ấm áp) kèm bảng tự kiểm tra để bạn chọn và sửa trước khi gửi.
+
+## Cách dùng
+
+Sửa mục **2.1 Dữ liệu tình huống** (kênh, tên khách, sự việc, cách khắc phục được phép), giữ nguyên phần còn lại rồi dán vào AI.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ

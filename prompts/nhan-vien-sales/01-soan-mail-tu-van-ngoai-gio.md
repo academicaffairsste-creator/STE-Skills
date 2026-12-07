@@ -1,11 +1,21 @@
 # Soạn mail trả lời khách hỏi tư vấn ngoài giờ
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Nhân viên › Sales (Kinh doanh) › Soạn mail trả lời |
-| Tình huống | Khách hỏi tư vấn sản phẩm ngoài giờ làm việc |
-| Vì sao là Prompt | Mail ngoài giờ, mỗi lần một khách; dán thông tin sản phẩm vào câu lệnh là đủ |
-| Cách dùng | Dán email của khách vào mục **2.1**, thay thông tin sản phẩm ở mục **2.2** bằng thông tin thật của công ty bạn, rồi dán prompt |
+## Prompt này giải quyết gì
+
+Giúp nhân viên kinh doanh trả lời email hỏi tư vấn của khách ngoài giờ làm việc, tự nhiên như người tư vấn thật, để không bỏ lỡ khách.
+
+## Giải quyết như thế nào
+
+- AI đóng vai nhân viên tư vấn, đọc email của khách để xác định nhu cầu và từng câu hỏi.
+- Chọn sản phẩm phù hợp từ thông tin sản phẩm bạn cung cấp, nêu 2-3 điểm nổi bật gắn với nhu cầu, giá và chính sách giao hàng.
+- Kết thư bằng bước tiếp theo rõ ràng để chốt đơn; không bịa thông số, giá, khuyến mãi ngoài thông tin đã cho.
+- Câu hỏi nào không trả lời được bằng thông tin có sẵn thì hẹn phản hồi trong giờ làm việc và liệt kê cho bạn những gì còn thiếu.
+
+## Cách dùng
+
+Dán email của khách vào mục **2.1**, thay thông tin sản phẩm và chính sách ở mục **2.2** bằng thông tin thật của công ty, rồi dán prompt.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ

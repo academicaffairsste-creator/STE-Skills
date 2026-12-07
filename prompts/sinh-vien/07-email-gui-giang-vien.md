@@ -1,11 +1,21 @@
 # Email gửi giảng viên (xin gia hạn / xin phúc khảo)
 
-| Mục | Nội dung |
-|---|---|
-| Nhánh XMind | AI Văn phòng › Sinh viên › Email gửi giảng viên |
-| Tình huống | Xin phúc khảo hoặc xin gia hạn nộp bài |
-| Vì sao là Prompt | Một email ngắn, làm 1 lần |
-| Cách dùng | Sửa mục **2.1** theo trường hợp của bạn (đổi "Mục đích" nếu là phúc khảo), rồi dán prompt |
+## Prompt này giải quyết gì
+
+Giúp sinh viên viết email gửi thầy/cô (xin gia hạn nộp bài, xin phúc khảo) lễ phép, ngắn gọn, chuyên nghiệp và dễ được đồng ý.
+
+## Giải quyết như thế nào
+
+- AI đóng vai cố vấn học tập, viết tiêu đề đủ thông tin: mã lớp, việc cần, họ tên, mã sinh viên.
+- Nội dung theo trình tự: kính gửi → giới thiệu → yêu cầu → lý do và minh chứng → hạn đề xuất → cam kết → cảm ơn.
+- Không bịa lý do hay minh chứng, không suồng sã, dưới 150 chữ.
+- Kèm câu nhắc lại lịch sự nếu thầy/cô chưa phản hồi và checklist trước khi gửi.
+
+## Cách dùng
+
+Sửa mục **2.1** theo trường hợp của bạn (đổi mục đích nếu là phúc khảo), rồi dán prompt.
+
+## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ
