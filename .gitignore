@@ -1,4 +1,7 @@
 # Tài liệu nguồn nội bộ (không đưa lên repo)
-*.xmind
+# Mọi file XMind ở mọi thư mục, mọi kiểu viết hoa đuôi file, kể cả file tạm / sao lưu
+*.[xX][mM][iI][nN][dD]
+*.[xX][mM][iI][nN][dD].*
+*.[xX][mM][iI][nN][dD]~
 Tong_hop_Structure_Prompt_30_11.docx
 __pycache__/
