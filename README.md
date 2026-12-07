@@ -16,6 +16,18 @@ Kho lưu trữ các **skill** của STE dành cho Claude. Mỗi skill là một 
 - Sắp phỏng vấn, cần sửa CV, hoặc chuẩn bị đàm phán lương → **Interview Coach**
 - Cần so sánh 10-30 sản phẩm/công ty/công cụ theo cùng một bộ tiêu chí → **Deep Research Outline**
 
+## Bộ prompt "AI Văn phòng"
+
+Ngoài skill, repo có thư mục [`prompts/`](./prompts) chứa **12 prompt riêng lẻ** cho các việc làm một lần (không cần skill hay web app), chia theo nhóm người dùng:
+
+| Nhóm | Thư mục | Prompt |
+|---|---|---|
+| Việc văn phòng ai cũng làm | `prompts/van-phong/` | Trả lời email khiếu nại / đánh giá xấu, Công thức Excel / Google Sheets, Tóm tắt tài liệu dài, Viết tin nhắn khó nói |
+| Sinh viên | `prompts/sinh-vien/` | Research tìm tài liệu, Phân tích khảo sát cho báo cáo cuối kỳ, Làm CV thực tập, Tóm tắt tài liệu trước giờ học, Trích dẫn tài liệu, Luyện phỏng vấn thực tập, Email gửi giảng viên |
+| Nhân viên Sales | `prompts/nhan-vien-sales/` | Soạn mail tư vấn khách ngoài giờ |
+
+Mỗi prompt theo cấu trúc chuẩn 5 phần: **Mục tiêu và vai trò → Input → Nhiệm vụ → Yêu cầu / Quy tắc → Outputs** (có ví dụ tốt/chưa tốt và tiêu chí tự kiểm tra). Cách dùng: mở file, copy khối prompt, sửa phần Input theo tình huống của bạn rồi dán vào ChatGPT, Claude hoặc Gemini. Chi tiết xem [`prompts/README.md`](./prompts/README.md).
+
 ## Cấu trúc thư mục
 
 Mỗi skill là **một thư mục** có cấu trúc chuẩn sau:
@@ -54,6 +66,11 @@ STE-Skills/
 │   ├── interview-coach.zip
 │   └── deep-research-outline.zip
 ├── docs/images/                       # Hình minh họa cho README
+├── prompts/                           # 12 prompt riêng lẻ "AI Văn phòng"
+│   ├── README.md                      # Danh sách, cấu trúc chuẩn và cách dùng
+│   ├── van-phong/                     # 4 prompt việc văn phòng chung
+│   ├── sinh-vien/                     # 7 prompt cho sinh viên
+│   └── nhan-vien-sales/               # 1 prompt cho nhân viên kinh doanh
 ├── smart-email-composer/
 │   ├── SKILL.md                       # Quy trình soạn email, bảng chỉnh giọng, checklist
 │   └── references/
