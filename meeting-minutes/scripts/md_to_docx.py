@@ -245,6 +245,8 @@ def convert(md_text, out_path, font, size, landscape, title_upper, page_number):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8"); sys.stderr.reconfigure(encoding="utf-8")
+    sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("input")
     ap.add_argument("-o", "--output")
@@ -260,7 +262,6 @@ def main():
             args.landscape, args.title_upper, not args.no_page_number)
     # Kiểm tra mở lại được
     Document(str(out))
-    sys.stdout.reconfigure(encoding="utf-8")
     print(f"Đã tạo: {out}")
 
 

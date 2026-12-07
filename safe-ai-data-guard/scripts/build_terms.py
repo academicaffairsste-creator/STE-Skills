@@ -102,6 +102,7 @@ def company_variants(full):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8"); sys.stderr.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("input")
     ap.add_argument("--person-col", help="Tên cột chứa họ tên người")

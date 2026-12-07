@@ -54,6 +54,7 @@ STOP_START = {"This", "The", "Any", "Each", "In", "If", "All", "No", "Such", "Ar
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8"); sys.stderr.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("source")
     ap.add_argument("-o", "--output", default="glossary.csv")

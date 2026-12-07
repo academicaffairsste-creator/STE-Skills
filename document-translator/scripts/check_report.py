@@ -28,6 +28,7 @@ def section(text, title):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8"); sys.stderr.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("report")
     ap.add_argument("--source", help="Bản gốc hoặc bản dịch để kiểm tra số điều khoản được trích")

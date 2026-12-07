@@ -154,6 +154,7 @@ SCAN_RE = re.compile(
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8"); sys.stderr.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ngay-hop", required=True, help="Ngày họp dd/mm/yyyy")
     ap.add_argument("--scan", help="File bản ghi cần quét các cụm thời gian")

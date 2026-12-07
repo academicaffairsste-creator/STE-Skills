@@ -97,13 +97,14 @@ def check(skill_dir: Path):
         except py_compile.PyCompileError as e:
             errors.append(f"{py.name} lỗi cú pháp: {e.msg}")
             continue
-        r = subprocess.run([sys.executable, "-I", "-X", "utf8", str(py), "--help"], capture_output=True, text=True, encoding="utf-8")
+        r = subprocess.run([sys.executable, "-I", str(py), "--help"], capture_output=True, text=True, encoding="utf-8")
         if r.returncode != 0:
             errors.append(f"{py.name} --help lỗi: {(r.stderr or r.stdout).strip()[:200]}")
     return errors, warnings
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8"); sys.stderr.reconfigure(encoding="utf-8")
     sys.stdout.reconfigure(encoding="utf-8")
     if len(sys.argv) < 2:
         sys.exit(__doc__)

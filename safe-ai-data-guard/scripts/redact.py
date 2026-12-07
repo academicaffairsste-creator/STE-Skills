@@ -334,6 +334,7 @@ def scan(text_parts, terms):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8"); sys.stderr.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("input")
     ap.add_argument("--terms", help="File danh sách tên riêng cần ẩn (khách hàng, công ty, dự án...)")

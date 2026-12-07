@@ -1,0 +1,328 @@
+{
+  "ban_cu": "hop-dong-v1-ban-gui-di.md",
+  "ban_moi": "hop-dong-v2-doi-tac-gui-lai.md",
+  "so_dieu_cu": 11,
+  "so_dieu_moi": 12,
+  "doi_so_dieu": {
+    "Điều 5": "Điều 6",
+    "Điều 6": "Điều 7",
+    "Điều 7": "Điều 8",
+    "Điều 8": "Điều 9",
+    "Điều 9": "Điều 10",
+    "Điều 10": "Điều 11",
+    "Điều 11": "Điều 12"
+  },
+  "thong_ke": {
+    "Đánh lại số Điều": 1,
+    "Sửa câu chữ": 12,
+    "Di chuyển khoản": 1,
+    "Thêm Điều": 1,
+    "Xoá câu": 1,
+    "Thêm khoản/đoạn": 1,
+    "Đổi tham chiếu điều khoản": 1
+  },
+  "thay_doi": [
+    {
+      "id": "TĐ-01",
+      "vi_tri": "Toàn hợp đồng",
+      "loai": "Đánh lại số Điều",
+      "ban_cu": "Điều 5. Thanh toán, Điều 6. Bảo hành, Điều 7. Phạt vi phạm và bồi thường thiệt hại, Điều 8. Bất khả kháng, Điều 9. Chấm dứt hợp đồng, Điều 10. Giải quyết tranh chấp, Điều 11. Điều khoản chung",
+      "ban_moi": "Điều 6. Thanh toán, Điều 7. Bảo hành, Điều 8. Phạt vi phạm và bồi thường thiệt hại, Điều 9. Bất khả kháng, Điều 10. Chấm dứt hợp đồng, Điều 11. Giải quyết tranh chấp, Điều 12. Điều khoản chung",
+      "chi_tiet": "Điều 5 → Điều 6; Điều 6 → Điều 7; Điều 7 → Điều 8; Điều 8 → Điều 9; Điều 9 → Điều 10; Điều 10 → Điều 11; Điều 11 → Điều 12",
+      "so_lieu": [],
+      "tu_khoa": []
+    },
+    {
+      "id": "TĐ-02",
+      "vi_tri": "Phần mở đầu, đoạn 13",
+      "loai": "Sửa câu chữ",
+      "ban_cu": "Tài khoản số: 1122334455 tại Ngân hàng TMCP Á Châu - Chi nhánh Củ Chi",
+      "ban_moi": "Tài khoản số: 9988776655 tại Ngân hàng TMCP Á Châu - Chi nhánh Bình Chánh",
+      "chi_tiet": "Tài khoản số: [-1122334455-] {+9988776655+} tại Ngân hàng TMCP Á Châu - Chi nhánh [-Củ Chi-] {+Bình Chánh+}",
+      "so_lieu": [],
+      "tu_khoa": []
+    },
+    {
+      "id": "TĐ-03",
+      "vi_tri": "Điều 1, khoản 1.3",
+      "loai": "Sửa câu chữ",
+      "ban_cu": "Đơn giá trên là cố định trong suốt thời gian thực hiện Hợp đồng, đã bao gồm chi phí in ấn, đóng gói và vận chuyển đến kho của Bên B.",
+      "ban_moi": "Đơn giá trên đã bao gồm chi phí in ấn và đóng gói, chưa bao gồm chi phí vận chuyển đến kho của Bên B.",
+      "chi_tiet": "Đơn giá trên [-là cố định trong suốt thời gian thực hiện Hợp đồng,-] đã bao gồm chi phí in [-ấn,-] {+ấn và+} đóng [-gói và-] {+gói, chưa bao gồm chi phí+} vận chuyển đến kho của Bên B.",
+      "so_lieu": [],
+      "tu_khoa": []
+    },
+    {
+      "id": "TĐ-04",
+      "vi_tri": "Điều 2, khoản 2.2",
+      "loai": "Sửa câu chữ; Đổi tỷ lệ %",
+      "ban_cu": "độ ẩm giấy không vượt quá 12%.",
+      "ban_moi": "độ ẩm giấy không vượt quá 14%.",
+      "chi_tiet": "độ ẩm giấy không vượt quá [-12%.-] {+14%.+}",
+      "so_lieu": [
+        {
+          "loai": "Tỷ lệ %",
+          "cu": [
+            "12%"
+          ],
+          "moi": [
+            "14%"
+          ]
+        }
+      ],
+      "tu_khoa": []
+    },
+    {
+      "id": "TĐ-05",
+      "vi_tri": "Điều 3, khoản 3.1",
+      "loai": "Sửa câu chữ; Đổi ngày",
+      "ban_cu": "Đợt 1 giao ngày 12/01/2027;",
+      "ban_moi": "Đợt 1 giao ngày 22/01/2027;",
+      "chi_tiet": "Đợt 1 giao ngày [-12/01/2027;-] {+22/01/2027;+}",
+      "so_lieu": [
+        {
+          "loai": "Ngày",
+          "cu": [
+            "12/01/2027"
+          ],
+          "moi": [
+            "22/01/2027"
+          ]
+        }
+      ],
+      "tu_khoa": []
+    },
+    {
+      "id": "TĐ-06",
+      "vi_tri": "Cũ: Điều 3, khoản 3.3 / Mới: Điều 4, khoản 4.3",
+      "loai": "Di chuyển khoản; Sửa câu chữ",
+      "ban_cu": "3.3. Bên A phải giao kèm phiếu kiểm tra chất lượng (COA) cho từng lô hàng.",
+      "ban_moi": "4.3. Bên A giao kèm phiếu kiểm tra chất lượng (COA) cho từng lô hàng khi Bên B yêu cầu.",
+      "chi_tiet": "Bên A [-phải-] giao kèm phiếu kiểm tra chất lượng (COA) cho từng lô [-hàng.-] {+hàng khi Bên B yêu cầu.+}",
+      "so_lieu": [],
+      "tu_khoa": [
+        "'phải': 1 → 0"
+      ]
+    },
+    {
+      "id": "TĐ-07",
+      "vi_tri": "Điều 4, khoản 4.2",
+      "loai": "Sửa câu chữ; Đổi thời hạn",
+      "ban_cu": "Trong vòng 05 ngày làm việc kể từ ngày nhận hàng, Bên B có quyền thông báo bằng văn bản về hàng không đạt chất lượng.",
+      "ban_moi": "Trong vòng 02 ngày kể từ ngày nhận hàng, Bên B có quyền thông báo bằng văn bản về hàng không đạt chất lượng. Quá thời hạn trên mà Bên B không có ý kiến bằng văn bản thì hàng hóa được coi là đã nghiệm thu đạt chất lượng.",
+      "chi_tiet": "Trong vòng [-05-] {+02+} ngày [-làm việc-] kể từ ngày nhận hàng, … hàng không đạt chất lượng. {+Quá thời hạn trên mà Bên B không có ý kiến bằng văn bản thì hàng hóa được coi là đã nghiệm thu đạt chất lượng.+}",
+      "so_lieu": [
+        {
+          "loai": "Thời hạn",
+          "cu": [
+            "05 ngày làm việc"
+          ],
+          "moi": [
+            "02 ngày"
+          ]
+        }
+      ],
+      "tu_khoa": [
+        "'bằng văn bản': 1 → 2",
+        "'ngày làm việc': 1 → 0"
+      ]
+    },
+    {
+      "id": "TĐ-08",
+      "vi_tri": "Điều 5 (bản mới)",
+      "loai": "Thêm Điều",
+      "ban_cu": "",
+      "ban_moi": "Điều 5. Điều chỉnh giá: 5.1. Trường hợp giá giấy nguyên liệu trên thị trường tăng từ 5% trở lên so với thời điểm ký Hợp đồng, Bên A có quyền điều chỉnh đơn giá tương ứng cho các đợt giao hàng chưa thực hiện. 5.2. Bên A thông báo cho Bên B ít nhất 07 ngày trước khi áp dụng đơn giá mới. Đơn giá mới mặc nhiên có hiệu lực nếu Bên B không phản hồi trong thời hạn này.",
+      "chi_tiet": "Thêm mới Điều 5. Điều chỉnh giá (2 đoạn)",
+      "so_lieu": [
+        {
+          "loai": "Tỷ lệ %",
+          "cu": [],
+          "moi": [
+            "5%"
+          ]
+        },
+        {
+          "loai": "Thời hạn",
+          "cu": [],
+          "moi": [
+            "07 ngày"
+          ]
+        }
+      ],
+      "tu_khoa": [
+        "'có quyền': 0 → 1"
+      ]
+    },
+    {
+      "id": "TĐ-09",
+      "vi_tri": "Cũ: Điều 5, khoản 5.1 / Mới: Điều 6, khoản 6.1",
+      "loai": "Sửa câu chữ; Đổi tỷ lệ %",
+      "ban_cu": "Bên B tạm ứng 10% tổng giá trị Hợp đồng trong vòng 05 ngày làm việc kể từ ngày ký Hợp đồng.",
+      "ban_moi": "Bên B tạm ứng 30% tổng giá trị Hợp đồng trong vòng 05 ngày làm việc kể từ ngày ký Hợp đồng.",
+      "chi_tiet": "Bên B tạm ứng [-10%-] {+30%+} tổng giá trị Hợp đồng … từ ngày ký Hợp đồng.",
+      "so_lieu": [
+        {
+          "loai": "Tỷ lệ %",
+          "cu": [
+            "10%"
+          ],
+          "moi": [
+            "30%"
+          ]
+        }
+      ],
+      "tu_khoa": []
+    },
+    {
+      "id": "TĐ-10",
+      "vi_tri": "Cũ: Điều 5, khoản 5.2 / Mới: Điều 6, khoản 6.2",
+      "loai": "Sửa câu chữ; Đổi thời hạn",
+      "ban_cu": "Giá trị còn lại của mỗi đợt được thanh toán trong vòng 30 ngày kể từ ngày Bên B nhận đủ hàng, biên bản giao nhận và hóa đơn giá trị gia tăng hợp lệ của đợt đó.",
+      "ban_moi": "Giá trị còn lại của mỗi đợt được thanh toán trong vòng 15 ngày kể từ ngày giao hàng của đợt đó.",
+      "chi_tiet": "Giá trị còn lại của mỗi đợt được thanh toán trong vòng [-30-] {+15+} ngày kể từ ngày [-Bên B nhận đủ hàng, biên bản-] giao [-nhận và hóa đơn giá trị gia tăng hợp lệ-] {+hàng+} của đợt đó.",
+      "so_lieu": [
+        {
+          "loai": "Thời hạn",
+          "cu": [
+            "30 ngày"
+          ],
+          "moi": [
+            "15 ngày"
+          ]
+        }
+      ],
+      "tu_khoa": []
+    },
+    {
+      "id": "TĐ-11",
+      "vi_tri": "Cũ: Điều 6, khoản 6.2 / Mới: Điều 7, khoản 7.2",
+      "loai": "Xoá câu",
+      "ban_cu": "Bên A chịu toàn bộ chi phí vận chuyển hàng đổi trả.",
+      "ban_moi": "",
+      "chi_tiet": "Câu bị xoá: Bên A chịu toàn bộ chi phí vận chuyển hàng đổi trả.",
+      "so_lieu": [],
+      "tu_khoa": [
+        "'toàn bộ': 1 → 0"
+      ]
+    },
+    {
+      "id": "TĐ-12",
+      "vi_tri": "Cũ: Điều 7, khoản 7.1 / Mới: Điều 8, khoản 8.1",
+      "loai": "Sửa câu chữ; Đổi tỷ lệ %",
+      "ban_cu": "Nếu Bên A giao hàng chậm so với thời hạn tại Điều 3, Bên A chịu phạt 0,5% giá trị phần hàng chậm giao cho mỗi ngày chậm, tổng mức phạt không vượt quá 8% giá trị phần nghĩa vụ bị vi phạm.",
+      "ban_moi": "Nếu Bên A giao hàng chậm so với thời hạn tại Điều 3, Bên A chịu phạt 0,2% giá trị phần hàng chậm giao cho mỗi ngày chậm, tổng mức phạt không vượt quá 3% giá trị phần hàng chậm giao.",
+      "chi_tiet": "Nếu Bên A giao hàng … 3, Bên A chịu phạt [-0,5%-] {+0,2%+} giá trị phần hàng chậm … mức phạt không vượt quá [-8%-] {+3%+} giá trị phần [-nghĩa vụ bị vi phạm.-] {+hàng chậm giao.+}",
+      "so_lieu": [
+        {
+          "loai": "Tỷ lệ %",
+          "cu": [
+            "0,5%",
+            "8%"
+          ],
+          "moi": [
+            "0,2%",
+            "3%"
+          ]
+        }
+      ],
+      "tu_khoa": []
+    },
+    {
+      "id": "TĐ-13",
+      "vi_tri": "Cũ: Điều 7, khoản 7.2 / Mới: Điều 8, khoản 8.2",
+      "loai": "Sửa câu chữ; Đổi tỷ lệ %",
+      "ban_cu": "Nếu Bên B chậm thanh toán so với thời hạn tại Điều 5, Bên B chịu lãi chậm trả 10%/năm trên số tiền chậm trả.",
+      "ban_moi": "Nếu Bên B chậm thanh toán so với thời hạn tại Điều 6, Bên B chịu lãi chậm trả 0,05%/ngày trên số tiền chậm trả.",
+      "chi_tiet": "Nếu Bên B chậm thanh … B chịu lãi chậm trả [-10%/năm-] {+0,05%/ngày+} trên số tiền chậm trả.",
+      "so_lieu": [
+        {
+          "loai": "Tỷ lệ %",
+          "cu": [
+            "10%"
+          ],
+          "moi": [
+            "0,05%"
+          ]
+        }
+      ],
+      "tu_khoa": []
+    },
+    {
+      "id": "TĐ-14",
+      "vi_tri": "Điều 8, khoản 8.4 (bản mới)",
+      "loai": "Thêm khoản/đoạn",
+      "ban_cu": "",
+      "ban_moi": "8.4. Tổng mức phạt và bồi thường thiệt hại của Bên A trong mọi trường hợp không vượt quá 5% tổng giá trị Hợp đồng.",
+      "chi_tiet": "Đoạn mới hoàn toàn",
+      "so_lieu": [
+        {
+          "loai": "Tỷ lệ %",
+          "cu": [],
+          "moi": [
+            "5%"
+          ]
+        }
+      ],
+      "tu_khoa": [
+        "'bồi thường': 0 → 1",
+        "'phạt': 0 → 1"
+      ]
+    },
+    {
+      "id": "TĐ-15",
+      "vi_tri": "Cũ: Điều 9, khoản 9.2 / Mới: Điều 10, khoản 10.2",
+      "loai": "Đổi tham chiếu điều khoản",
+      "ban_cu": "Hợp đồng có thể chấm dứt nếu sự kiện bất khả kháng theo Điều 8 kéo dài quá 30 ngày. (quy đổi theo số mới: Hợp đồng có thể chấm dứt nếu sự kiện bất khả kháng theo Điều 9 kéo dài quá 30 ngày.)",
+      "ban_moi": "Hợp đồng có thể chấm dứt nếu sự kiện bất khả kháng theo Điều 8 kéo dài quá 30 ngày.",
+      "chi_tiet": "Hợp đồng có thể chấm … bất khả kháng theo Điều [-9-] {+8+} kéo dài quá 30 ngày. | Lưu ý: phần [-...-] là số Điều/khoản mà tham chiếu cũ lẽ ra phải mang sau khi đánh lại số; bản mới lại ghi số ở phần {+...+}. Kiểm tra đối tác cố ý đổi hay quên cập nhật tham chiếu.",
+      "so_lieu": [],
+      "tu_khoa": []
+    },
+    {
+      "id": "TĐ-16",
+      "vi_tri": "Cũ: Điều 10, khoản 10.1 / Mới: Điều 11, khoản 11.1",
+      "loai": "Sửa câu chữ",
+      "ban_cu": "Nếu không thương lượng được trong vòng 30 ngày, một bên có quyền khởi kiện tại Tòa án nhân dân có thẩm quyền nơi Bên B đặt trụ sở.",
+      "ban_moi": "Nếu không thương lượng được trong vòng 30 ngày, tranh chấp được giải quyết tại một trung tâm trọng tài thương mại tại TP. Hồ Chí Minh do Bên A lựa chọn.",
+      "chi_tiet": "Nếu không thương lượng được trong vòng 30 ngày, {+tranh chấp được giải quyết tại+} một [-bên có quyền khởi kiện-] {+trung tâm trọng tài thương mại+} tại [-Tòa án nhân dân có thẩm quyền nơi-] {+TP. Hồ Chí Minh do+} Bên [-B đặt trụ sở.-] {+A lựa chọn.+}",
+      "so_lieu": [],
+      "tu_khoa": [
+        "'có quyền': 1 → 0",
+        "'trọng tài': 0 → 1",
+        "'Tòa án': 1 → 0"
+      ]
+    },
+    {
+      "id": "TĐ-17",
+      "vi_tri": "Cũ: Điều 11, khoản 11.1 / Mới: Điều 12, khoản 12.1",
+      "loai": "Sửa câu chữ; Đổi thời hạn",
+      "ban_cu": "Hợp đồng có hiệu lực từ ngày ký đến hết ngày 31/12/2027.",
+      "ban_moi": "Hợp đồng có hiệu lực từ ngày ký đến hết ngày 31/12/2027 và tự động gia hạn thêm 12 tháng nếu không bên nào thông báo chấm dứt trước ít nhất 60 ngày.",
+      "chi_tiet": "Hợp đồng có hiệu lực từ ngày ký đến hết ngày [-31/12/2027.-] {+31/12/2027 và tự động gia hạn thêm 12 tháng nếu không bên nào thông báo chấm dứt trước ít nhất 60 ngày.+}",
+      "so_lieu": [
+        {
+          "loai": "Thời hạn",
+          "cu": [],
+          "moi": [
+            "12 tháng",
+            "60 ngày"
+          ]
+        }
+      ],
+      "tu_khoa": [
+        "'tự động gia hạn': 0 → 1"
+      ]
+    },
+    {
+      "id": "TĐ-18",
+      "vi_tri": "Cũ: Điều 11, khoản 11.3 / Mới: Điều 12, khoản 12.3",
+      "loai": "Sửa câu chữ",
+      "ban_cu": "Hợp đồng được lập thành 04 bản có giá trị pháp lý như nhau, mỗi bên giữ 02 bản.",
+      "ban_moi": "Hợp đồng được lập thành 04 (bốn) bản có giá trị pháp lý như nhau, mỗi bên giữ 02 bản.",
+      "chi_tiet": "Hợp đồng được lập thành 04 {+(bốn)+} bản có giá trị pháp … mỗi bên giữ 02 bản.",
+      "so_lieu": [],
+      "tu_khoa": []
+    }
+  ]
+}

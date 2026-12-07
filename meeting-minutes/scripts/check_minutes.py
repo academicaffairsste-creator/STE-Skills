@@ -45,6 +45,7 @@ def table_rows(block: str):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8"); sys.stderr.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("bien_ban", help="File biên bản markdown")
     args = ap.parse_args()

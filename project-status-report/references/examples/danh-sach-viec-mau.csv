@@ -1,0 +1,25 @@
+STT,Hạng mục,Tên công việc,Người phụ trách,Ngày bắt đầu,Hạn chót,Trạng thái,% hoàn thành,Trọng số (ngày công),Mốc,Ngày hoàn thành,Ghi chú
+1,Khởi động,Họp khởi động dự án và chốt phạm vi,Trần Minh Đức,02/11/2026,04/11/2026,Hoàn thành,100,1,x,04/11/2026,
+2,Khởi động,Khảo sát quy trình bán hàng và kho của khách,Lê Thu Hà,04/11/2026,11/11/2026,Hoàn thành,100,5,,11/11/2026,
+3,Khởi động,Tài liệu yêu cầu chức năng được khách ký duyệt,Lê Thu Hà,09/11/2026,18/11/2026,Hoàn thành,100,5,x,19/11/2026,Khách ký trễ 1 ngày
+4,Thiết kế,"Thiết kế giao diện trang chủ, danh mục, chi tiết sản phẩm",Phạm Ngọc Anh,16/11/2026,27/11/2026,Hoàn thành,100,6,,26/11/2026,
+5,Thiết kế,"Thiết kế giao diện giỏ hàng, thanh toán, tài khoản",Phạm Ngọc Anh,23/11/2026,02/12/2026,Hoàn thành,100,5,,02/12/2026,
+6,Thiết kế,Khách duyệt toàn bộ thiết kế giao diện,Phạm Ngọc Anh,30/11/2026,04/12/2026,Hoàn thành,100,2,x,03/12/2026,"Khách góp ý 2 vòng, đã chốt bản cuối"
+7,Lập trình,Dựng khung hệ thống và máy chủ thử nghiệm,Nguyễn Văn Khoa,16/11/2026,24/11/2026,Hoàn thành,100,4,,24/11/2026,
+8,Lập trình,Chức năng quản lý sản phẩm (trang quản trị),Nguyễn Văn Khoa,23/11/2026,01/12/2026,Hoàn thành,100,6,,01/12/2026,
+9,Lập trình,"Trang chủ, danh mục, chi tiết sản phẩm (web)",Đỗ Quang Huy,30/11/2026,09/12/2026,Đang làm,40,8,,,
+10,Lập trình,Trang quản trị đơn hàng,Nguyễn Văn Khoa,02/12/2026,08/12/2026,Đang làm,30,4,,,
+11,Lập trình,"Kết nối phần mềm kế toán của khách (đồng bộ tồn kho, đơn hàng)",Nguyễn Văn Khoa,25/11/2026,03/12/2026,Chờ khách,20,8,,,Chờ khách gửi tài liệu kết nối từ 25/11; đã nhắc 2 lần
+12,Lập trình,Giỏ hàng và đặt hàng (web),Đỗ Quang Huy,07/12/2026,16/12/2026,Chưa bắt đầu,0,8,,,
+13,Lập trình,Tích hợp cổng thanh toán trực tuyến,Nguyễn Văn Khoa,07/12/2026,18/12/2026,Chưa bắt đầu,0,6,,,Cần khách đăng ký tài khoản cổng thanh toán (mất 5-7 ngày làm việc)
+14,Lập trình,Tích hợp đơn vị vận chuyển,Đỗ Quang Huy,14/12/2026,23/12/2026,Chưa bắt đầu,0,5,,,
+15,Lập trình,Ứng dụng đặt hàng trên điện thoại - màn hình chính,Vũ Thị Lan,30/11/2026,11/12/2026,Đang làm,20,10,,,
+16,Lập trình,"Ứng dụng đặt hàng - giỏ hàng, thanh toán",Vũ Thị Lan,14/12/2026,28/12/2026,Chưa bắt đầu,0,12,,,
+17,Lập trình,Hoàn tất lập trình chức năng chính,Nguyễn Văn Khoa,,28/12/2026,Chưa bắt đầu,0,0,x,,
+18,Dữ liệu,"Nhập dữ liệu 350 sản phẩm (mô tả, giá, ảnh)",Lê Thu Hà,23/11/2026,02/12/2026,Đang làm,40,6,,,Mới nhận 140/350 bộ ảnh từ khách
+19,Dữ liệu,Chuyển dữ liệu 2.100 khách hàng cũ sang hệ thống mới,Lê Thu Hà,07/12/2026,11/12/2026,Chưa bắt đầu,0,3,,,
+20,Nội dung,"Viết nội dung trang giới thiệu, chính sách đổi trả, giao hàng",Phạm Ngọc Anh,30/11/2026,04/12/2026,Hoàn thành,100,2,,04/12/2026,
+21,Kiểm thử,Kiểm thử nội bộ vòng 1,Bùi Thanh Tâm,21/12/2026,30/12/2026,Chưa bắt đầu,0,8,,,
+22,Kiểm thử,Khách kiểm thử chấp nhận (UAT),Bùi Thanh Tâm,04/01/2027,08/01/2027,Chưa bắt đầu,0,5,x,,
+23,Triển khai,Đào tạo nhân viên khách sử dụng hệ thống,Lê Thu Hà,11/01/2027,13/01/2027,Chưa bắt đầu,0,3,,,
+24,Triển khai,Chính thức vận hành (go-live),Trần Minh Đức,,15/01/2027,Chưa bắt đầu,0,0,x,,
