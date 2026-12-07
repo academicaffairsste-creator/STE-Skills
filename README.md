@@ -122,6 +122,10 @@ STE-Skills/
 
 Script viết bằng Python 3; đọc/xuất `.docx` cần `python-docx`, đọc `.xlsx` cần `openpyxl` (`pip install python-docx openpyxl`). Skill vẫn dùng được trên claude.ai khi không chạy script: Claude làm theo quy trình và mẫu biểu, phần kiểm tra tự động được thay bằng checklist trong `SKILL.md`.
 
+Bên trong file `.zip` của mỗi skill (thư mục skill nằm ngay gốc zip):
+
+![Cấu trúc file zip của một skill](docs/images/zip-structure.svg)
+
 
 ## Hướng dẫn tải về
 
@@ -171,7 +175,15 @@ mkdir -p .claude/skills
 cp -r smart-email-composer .claude/skills/
 ```
 
-Lặp lại với các skill khác cần dùng (mỗi skill là một thư mục). Khởi động lại Claude Code, rồi gõ `/` để xem skill trong danh sách.
+Lặp lại với các skill khác cần dùng (mỗi skill là một thư mục). Muốn cài **tất cả** skill một lần (chạy trong thư mục repo đã clone):
+
+```bash
+mkdir -p ~/.claude/skills
+for d in */; do [ -f "$d/SKILL.md" ] && cp -r "$d" ~/.claude/skills/; done
+pip install python-docx openpyxl   # thư viện cho các script đọc/xuất Word, Excel
+```
+
+Khởi động lại Claude Code, rồi gõ `/` để xem skill trong danh sách.
 
 ## Cách dùng từng skill
 
@@ -208,13 +220,13 @@ Chi tiết từng lệnh nằm trong thư mục `interview-coach/references/`; x
 Nêu chủ đề so sánh, ví dụ: *"So sánh các nền tảng LMS cho doanh nghiệp"*. Skill chạy 4 giai đoạn: (1) lập dàn ý và danh sách trường thông tin, (2) bổ sung đối tượng/trường nếu cần, (3) nghiên cứu sâu song song từng đối tượng, (4) xuất `report.md`. Mỗi giai đoạn đều dừng để bạn xác nhận. Skill này cần môi trường có công cụ `Agent` và tìm kiếm web (ví dụ Claude Code).
 
 ### Meeting Minutes
-Dán hoặc tải bản ghi cuộc họp (transcript Zoom/Meet/Teams, file `.vtt`, `.srt`, `.docx`, ghi chú tay) và nói *"Soạn biên bản cuộc họp này"*. Claude hỏi một lượt các thông tin còn thiếu (đặc biệt **ngày họp** để quy đổi "thứ Sáu tuần sau" thành ngày cụ thể, danh sách người tham dự, loại cuộc họp), làm sạch bản ghi, trích xuất kết luận và việc cần làm kèm căn cứ, rà các quyết định bị thay đổi cuối buổi, rồi điền mẫu biên bản cố định. Việc không rõ người phụ trách hoặc hạn chót được ghi "Chưa rõ" / "Chưa xác định" và đưa vào mục **Cần xác nhận**, không tự đoán. Kết quả gồm biên bản đầy đủ và bản tin ngắn để gửi nhóm chat.
+Dán hoặc tải bản ghi cuộc họp (transcript Zoom/Meet/Teams, file `.vtt`, `.srt`, `.docx`, ghi chú tay) và nói *"Soạn biên bản cuộc họp này"*. Claude hỏi một lượt các thông tin còn thiếu (đặc biệt **ngày họp** để quy đổi "thứ Sáu tuần sau" thành ngày cụ thể, danh sách người tham dự, loại cuộc họp), làm sạch bản ghi, trích xuất kết luận và việc cần làm kèm căn cứ, rà các quyết định bị thay đổi cuối buổi, rồi điền mẫu biên bản cố định. Việc không rõ người phụ trách hoặc hạn chót được ghi "Chưa rõ" / "Chưa xác định" và đưa vào mục **Cần xác nhận**, không tự đoán. Kết quả gồm biên bản đầy đủ, bản tin ngắn để gửi nhóm chat và file Word nếu cần. Script hỗ trợ: `clean_transcript.py` (làm sạch transcript/phụ đề, thống kê người nói), `resolve_dates.py` (quy đổi mốc thời gian, quét cả bản ghi), `check_minutes.py` (kiểm tra biên bản), `md_to_docx.py` (xuất Word). Ví dụ hoàn chỉnh: `meeting-minutes/references/examples/`.
 
 ### Document Translator
-Gửi tài liệu và nói *"Dịch hợp đồng này sang tiếng Việt, chỉ ra điều khoản bất lợi cho bên mình"*. Claude hỏi bạn là bên nào trong hợp đồng và mục đích dịch, lập bản đồ cấu trúc và **bảng thuật ngữ trước khi dịch**, dịch tuần tự từng phần (giữ thuật ngữ gốc trong ngoặc, giữ nguyên đánh số và con số), chạy script kiểm tra con số / đoạn sót / phần chưa dịch, rồi rà rủi ro theo 12 nhóm điều khoản với 3 mức 🔴 Đỏ / 🟡 Vàng / 🟢 Xanh, kể cả điều khoản bị thiếu. Bản dịch phục vụ việc hiểu và đàm phán, không thay thế bản dịch công chứng hay tư vấn pháp lý.
+Gửi tài liệu và nói *"Dịch hợp đồng này sang tiếng Việt, chỉ ra điều khoản bất lợi cho bên mình"*. Claude hỏi bạn là bên nào trong hợp đồng và mục đích dịch, lập bản đồ cấu trúc và **bảng thuật ngữ trước khi dịch**, dịch tuần tự từng phần (giữ thuật ngữ gốc trong ngoặc, giữ nguyên đánh số và con số), chạy script kiểm tra con số / đoạn sót / phần chưa dịch, rồi rà rủi ro theo 12 nhóm điều khoản với 3 mức 🔴 Đỏ / 🟡 Vàng / 🟢 Xanh, kể cả điều khoản bị thiếu. Có checklist riêng cho 7 loại hợp đồng và mẫu câu đề xuất sửa Anh - Việt để gửi đối tác. Script hỗ trợ: `split_sections.py` (bản đồ cấu trúc, chia phần), `extract_terms.py` (rút thuật ngữ kèm gợi ý dịch), `check_translation.py` (con số, đoạn sót, phần chưa dịch, thuật ngữ), `check_report.py` (kiểm tra báo cáo rủi ro), `build_bilingual_docx.py` (Word song ngữ 2 cột). Bản dịch phục vụ việc hiểu và đàm phán, không thay thế bản dịch công chứng hay tư vấn pháp lý.
 
 ### Safe AI Data Guard
-Hỏi *"Dán file khách hàng này vào AI có sao không?"* hoặc *"Ẩn danh file này trước khi gửi AI"*. Claude phân loại dữ liệu (không được đưa / chỉ đưa sau khi ẩn danh / được đưa), rồi chạy script **trên máy bạn** để thay họ tên, số điện thoại, email, CCCD, số tài khoản, số thẻ, MST, địa chỉ, mật khẩu... bằng mã giả như `[TEN_001]`, `[SDT_001]` (cùng giá trị luôn cùng mã), xem trước, rà lần hai, quét lại phần sót. Sau khi AI trả lời, `restore.py` khôi phục giá trị thật. **Bảng đối chiếu mã → giá trị thật luôn giữ trên máy, không dán vào AI.** Skill cần môi trường chạy được Python (ví dụ Claude Code); nếu không, Claude hướng dẫn ẩn danh thủ công.
+Hỏi *"Dán file khách hàng này vào AI có sao không?"* hoặc *"Ẩn danh file này trước khi gửi AI"*. Claude phân loại dữ liệu (không được đưa / chỉ đưa sau khi ẩn danh / được đưa), rồi chạy script **trên máy bạn** để thay họ tên, số điện thoại, email, CCCD, số tài khoản, số thẻ, MST, địa chỉ, mật khẩu... bằng mã giả như `[TEN_001]`, `[SDT_001]` (cùng giá trị luôn cùng mã), xem trước, rà lần hai, quét lại phần sót. Sau khi AI trả lời, `restore.py` khôi phục giá trị thật. **Bảng đối chiếu mã → giá trị thật luôn giữ trên máy, không dán vào AI.** Có file Excel khách hàng thì `build_terms.py` tự tạo danh sách tên riêng (cả các cách gọi "chị Lan", tên công ty rút gọn); với bảng có thể giữ nguyên cột cần phân tích (`--keep-cols "Doanh số"`) hoặc ép ẩn cả cột (`--col-type "Mã KH=MAKH"`). Skill còn soạn được **quy tắc dùng AI an toàn 1 trang** để ban hành cho nhân viên. Cần môi trường chạy được Python (ví dụ Claude Code); nếu không, Claude hướng dẫn ẩn danh thủ công.
 
 ### Admin Document Writer
 Nói *"Soạn thông báo nghỉ Tết 2027 cho công ty"* hoặc *"Soạn quyết định khen thưởng nhân viên"*. Claude chọn loại văn bản, hỏi một lượt (tên cơ quan, số ký hiệu, người ký, nơi nhận...), điền mẫu, kiểm tra thể thức bằng script rồi dựng file Word đúng bố cục (Quốc hiệu - Tiêu ngữ, số ký hiệu, địa danh ngày tháng, phần ký và Nơi nhận). Lịch nghỉ lễ chỉ tính theo nguyên tắc của Bộ luật Lao động và luôn nhắc đối chiếu thông báo chính thức hằng năm.
