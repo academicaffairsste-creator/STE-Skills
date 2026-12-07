@@ -1,0 +1,11 @@
+# Danh sách tên riêng cần ẩn danh - dùng với: python redact.py <file> --terms ten-rieng.txt
+# Mỗi dòng một đối tượng. Nhiều cách gọi của cùng một đối tượng cách nhau bằng dấu |
+# Có thể ghi loại ở đầu dòng (chữ in hoa, không dấu): TEN, CONGTY, DUAN, SANPHAM... Không ghi thì loại là KHAC.
+# Dòng bắt đầu bằng GIU: là giữ nguyên, không ẩn (dùng khi công cụ nhận nhầm).
+# Dòng bắt đầu bằng # là ghi chú.
+
+TEN: Nguyễn Thị Lan|chị Lan|Ms. Lan
+TEN: Trần Văn Bình|anh Bình
+CONGTY: Công ty TNHH Minh Phát|Minh Phát
+DUAN: Dự án Sao Mai|Sao Mai
+GIU: Grab
