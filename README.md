@@ -18,15 +18,15 @@ Kho lưu trữ các **skill** của STE dành cho Claude. Mỗi skill là một 
 
 ## Bộ prompt "AI Văn phòng"
 
-Ngoài skill, repo có thư mục [`prompts/`](./prompts) chứa **12 prompt riêng lẻ** cho các việc làm một lần (không cần skill hay web app), chia theo nhóm người dùng:
+Ngoài skill, repo có thư mục [`prompts/`](./prompts) chứa **12 prompt mẫu tổng quát** cho các việc làm một lần (không cần skill hay web app), chia theo nhóm người dùng. Mỗi prompt có các chỗ `[...]` để điền, dùng được cho nhiều tình huống trong cùng loại vấn đề:
 
 | Nhóm | Thư mục | Prompt |
 |---|---|---|
-| Việc văn phòng ai cũng làm | `prompts/van-phong/` | Trả lời email khiếu nại / đánh giá xấu, Công thức Excel / Google Sheets, Tóm tắt tài liệu dài, Viết tin nhắn khó nói |
-| Sinh viên | `prompts/sinh-vien/` | Research tìm tài liệu, Phân tích khảo sát cho báo cáo cuối kỳ, Làm CV thực tập, Tóm tắt tài liệu trước giờ học, Trích dẫn tài liệu, Luyện phỏng vấn thực tập, Email gửi giảng viên |
-| Nhân viên Sales | `prompts/nhan-vien-sales/` | Soạn mail tư vấn khách ngoài giờ |
+| Việc văn phòng | `prompts/van-phong/` | Phản hồi khách hàng không hài lòng, Công thức Excel / Google Sheets, Tóm tắt tài liệu dài, Viết tin nhắn khó nói |
+| Sinh viên | `prompts/sinh-vien/` | Research tìm tài liệu, Phân tích dữ liệu khảo sát, Viết / tối ưu CV theo JD, Tóm tắt tài liệu trước giờ học, Trích dẫn tài liệu, Luyện phỏng vấn, Email gửi giảng viên |
+| Nhân viên Sales | `prompts/nhan-vien-sales/` | Trả lời khách hỏi tư vấn sản phẩm / dịch vụ |
 
-Mỗi prompt theo cấu trúc chuẩn 5 phần: **Mục tiêu và vai trò → Input → Nhiệm vụ → Yêu cầu / Quy tắc → Outputs** (có ví dụ tốt/chưa tốt và tiêu chí tự kiểm tra). Cách dùng: mở file, copy khối prompt, sửa phần Input theo tình huống của bạn rồi dán vào ChatGPT, Claude hoặc Gemini. Chi tiết xem [`prompts/README.md`](./prompts/README.md).
+Mỗi prompt theo cấu trúc chuẩn 5 phần: **Mục tiêu và vai trò → Input → Nhiệm vụ → Yêu cầu / Quy tắc → Outputs** (có ví dụ tốt/chưa tốt và tiêu chí tự kiểm tra). Cách dùng: mở file, copy khối prompt, thay các chỗ `[...]` bằng thông tin của bạn rồi dán vào ChatGPT, Claude hoặc Gemini. Chi tiết xem [`prompts/README.md`](./prompts/README.md).
 
 ## Cấu trúc thư mục
 

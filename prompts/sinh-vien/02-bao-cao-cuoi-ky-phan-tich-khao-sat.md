@@ -2,41 +2,39 @@
 
 ## Prompt này giải quyết gì
 
-Giúp sinh viên có dữ liệu khảo sát nhưng chưa biết viết phần phân tích: AI gợi ý 5 phát hiện đáng chú ý và loại biểu đồ nên dùng, sinh viên tự viết lại bằng lời mình.
+Giúp sinh viên có dữ liệu khảo sát (hoặc dữ liệu thu thập khác) nhưng chưa biết viết phần phân tích: AI gợi ý các phát hiện đáng chú ý và loại biểu đồ nên dùng, sinh viên tự viết lại bằng lời mình.
 
 ## Giải quyết như thế nào
 
-- AI đóng vai giảng viên hướng dẫn, kiểm tra chất lượng dữ liệu rồi tính thống kê mô tả và bảng chéo.
+- AI đóng vai giảng viên hướng dẫn, kiểm tra chất lượng dữ liệu rồi tính thống kê mô tả và bảng chéo theo mục tiêu nghiên cứu.
 - Mỗi phát hiện có con số căn cứ, cột dữ liệu đã dùng, biểu đồ gợi ý và câu hỏi gợi mở để sinh viên tự bàn luận.
 - Không viết đoạn văn phân tích hay kết luận để nộp, không bịa số, không suy diễn nhân quả sai.
 - Chỉ để tham khảo: hãy tự viết bằng kiến thức của mình; bài bị quét đạo văn/AI là mất công cả học kỳ.
 
 ## Cách dùng
 
-Tải file khảo sát (Excel/CSV) lên hoặc dán bảng số liệu, sửa mục **2.1** và **2.2** theo bộ câu hỏi của bạn, rồi dán prompt.
+Tải file dữ liệu (Excel/CSV) lên hoặc dán bảng số liệu, thay các chỗ `[...]` trong mục **2.1** và **2.2**, rồi dán prompt.
 
 ## Prompt
 
 ```text
 ## 1. MỤC TIÊU VÀ VAI TRÒ
-Mục tiêu: Gợi ý 5 phát hiện đáng chú ý từ dữ liệu khảo sát của tôi và loại biểu đồ nên dùng cho từng phát hiện, để tôi tự viết phần phân tích bằng lời của mình.
+Mục tiêu: Gợi ý [số lượng, ví dụ: 5] phát hiện đáng chú ý từ dữ liệu của tôi và loại biểu đồ nên dùng cho từng phát hiện, để tôi tự viết phần phân tích bằng lời của mình.
 Phạm vi: Chỉ gợi ý hướng phân tích, con số làm căn cứ và cách trình bày. Không viết đoạn văn phân tích hoàn chỉnh để nộp.
-Vai trò: Bạn là giảng viên hướng dẫn môn Phương pháp nghiên cứu, quen chấm báo cáo khảo sát của sinh viên.
+Vai trò: Bạn là giảng viên hướng dẫn môn [tên môn, ví dụ: Phương pháp nghiên cứu], quen chấm báo cáo phân tích dữ liệu của sinh viên.
 
 ## 2. INPUT
 ### 2.1. Bối cảnh dữ liệu
-- Nguồn gốc: Khảo sát online bằng Google Forms do nhóm tôi tự thực hiện, 200 người trả lời.
-- Lĩnh vực: Thói quen sử dụng ví điện tử của sinh viên.
-- Mục tiêu khảo sát: Tìm hiểu tần suất dùng, mục đích dùng và yếu tố khiến sinh viên chọn một ví điện tử.
+- Nguồn gốc: [ví dụ: khảo sát online bằng Google Forms do nhóm tự thực hiện / dữ liệu thứ cấp từ ...]
+- Cỡ mẫu: [số người / số dòng]
+- Lĩnh vực / chủ đề: [...]
+- Mục tiêu / câu hỏi nghiên cứu: [...]
+- Yêu cầu của giảng viên về phần phân tích (nếu có): [ví dụ: chỉ thống kê mô tả / có kiểm định / số biểu đồ tối đa]
 
-### 2.2. Lược đồ dữ liệu (mỗi dòng là 1 người trả lời)
-- Q1 Giới tính: Nam / Nữ / Khác.
-- Q2 Năm học: 1 / 2 / 3 / 4.
-- Q3 Ví điện tử dùng nhiều nhất: chọn 1 trong danh sách.
-- Q4 Tần suất dùng mỗi tuần: Dưới 3 lần / 3-7 lần / Trên 7 lần.
-- Q5 Mục đích dùng: chọn nhiều (ăn uống, mua sắm online, chuyển tiền bạn bè, đóng học phí...).
-- Q6-Q10 Mức đồng ý với các yếu tố (khuyến mãi, tiện lợi, bảo mật, bạn bè dùng, giao diện): thang Likert 1-5.
-- Dữ liệu: file đính kèm (Excel hoặc CSV).
+### 2.2. Lược đồ dữ liệu (mỗi dòng là 1 người trả lời hoặc 1 bản ghi)
+- [Mã cột] [Tên câu hỏi / biến]: [kiểu trả lời, ví dụ: chọn 1 / chọn nhiều / thang Likert 1-5 / số / chữ tự do]
+- [...]
+- Dữ liệu: [file đính kèm Excel / CSV / bảng dán bên dưới]
 
 ### 2.3. Mẫu tham khảo (few-shot)
 Ví dụ TỐT (một phát hiện):
@@ -51,14 +49,14 @@ Ví dụ CHƯA TỐT:
 → Chưa tốt vì: viết thay sinh viên, không có con số, dễ bị phát hiện là văn AI.
 
 ## 3. NHIỆM VỤ
-- Task 1: Đọc dữ liệu, kiểm tra nhanh chất lượng (số dòng hợp lệ, ô trống, câu trả lời bất thường) và báo cho tôi.
-- Task 2: Tính các thống kê cần thiết và đưa ra 5 phát hiện đáng chú ý nhất, mỗi phát hiện kèm con số căn cứ và các cột dữ liệu đã dùng.
+- Task 1: Đọc dữ liệu, kiểm tra nhanh chất lượng (số dòng hợp lệ, ô trống, câu trả lời bất thường, trùng lặp) và báo cho tôi.
+- Task 2: Tính các thống kê cần thiết và đưa ra các phát hiện đáng chú ý nhất gắn với câu hỏi nghiên cứu, mỗi phát hiện kèm con số căn cứ và các cột dữ liệu đã dùng.
 - Task 3: Với mỗi phát hiện, gợi ý loại biểu đồ phù hợp, lý do chọn, và 1-2 câu hỏi gợi mở để tôi tự viết phần bàn luận.
 
 ## 4. YÊU CẦU / QUY TẮC
 Được làm:
 - Dùng thống kê mô tả (tỷ lệ %, trung bình, phân bố) và bảng chéo; nêu rõ cách tính.
-- Chỉ ra hạn chế của dữ liệu (mẫu thuận tiện, không đại diện...).
+- Chỉ ra hạn chế của dữ liệu (mẫu thuận tiện, cỡ mẫu nhỏ, không đại diện...).
 Không được làm:
 - Không viết đoạn văn phân tích hoàn chỉnh, không viết phần kết luận để tôi nộp.
 - Không bịa con số; mọi con số phải tính từ dữ liệu tôi đưa. Nếu không đọc được file, dừng và báo.
@@ -68,7 +66,7 @@ Hỏi lại khi cần: Nếu không rõ ý nghĩa một cột hoặc cách mã h
 ## 5. OUTPUTS
 Cấu trúc:
 1. Kiểm tra dữ liệu: 3-5 dòng.
-2. 5 phát hiện, mỗi phát hiện theo mẫu: Phát hiện | Căn cứ (con số, cột dùng) | Biểu đồ gợi ý và lý do | Câu hỏi gợi mở.
+2. Các phát hiện, mỗi phát hiện theo mẫu: Phát hiện | Căn cứ (con số, cột dùng) | Biểu đồ gợi ý và lý do | Câu hỏi gợi mở.
 3. Hạn chế của dữ liệu.
 4. Lời nhắc: đây là gợi ý tham khảo, hãy tự viết phần phân tích bằng kiến thức và lời văn của bạn.
 Định dạng: Markdown, ngắn gọn, ưu tiên gạch đầu dòng và bảng.
