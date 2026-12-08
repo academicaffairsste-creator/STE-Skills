@@ -1,6 +1,17 @@
+<p align="left">
+  <img src="docs/images/starttrain-logo.png" alt="Starttrain - The Next Analyst" width="300">
+</p>
+
 # STE Skills
 
-Kho lưu trữ các **skill** của STE dành cho Claude. Mỗi skill là một bộ hướng dẫn giúp Claude thực hiện tốt một loại công việc cụ thể (soạn email, biên bản họp, văn bản hành chính, quy trình SOP, hợp đồng, proposal, báo cáo, nhận xét nhân sự, dùng AI an toàn...). Toàn bộ nội dung đã được Việt hóa.
+Kho lưu trữ **skill** và **prompt** của STE dành cho Claude, toàn bộ đã được Việt hóa.
+
+| Hạng mục | Số lượng | Là gì | Đi tới |
+|---|---|---|---|
+| **Skill** | **19** | Bộ hướng dẫn cài vào Claude (thư mục có `SKILL.md`, kèm script, mẫu biểu, ví dụ), dùng cho việc lặp lại theo quy trình cố định: biên bản họp, văn bản hành chính, SOP, hợp đồng, proposal, báo cáo, nhận xét nhân sự, dùng AI an toàn... | [Danh sách skill](#danh-sách-skill) |
+| **Prompt** | **12** | Câu lệnh mẫu tổng quát để copy - dán, dùng cho việc làm một lần, không cần cài đặt | [Bộ prompt](#bộ-prompt-ai-văn-phòng) |
+
+Skill và prompt là hai bộ riêng, không tính gộp.
 
 ## Danh sách skill
 
