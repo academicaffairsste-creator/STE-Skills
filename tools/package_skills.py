@@ -2,8 +2,8 @@
 """Đóng gói skill thành file zip trong dist/ (thư mục skill nằm ngay gốc zip, bỏ __pycache__).
 
 Cách dùng:
-    python tools/package_skills.py <skill> [<skill> ...]
-    python tools/package_skills.py --all        # mọi thư mục có SKILL.md ở gốc repo
+    python tools/package_skills.py <ten-skill> [<ten-skill> ...]   # tên thư mục trong skills/
+    python tools/package_skills.py --all        # mọi skill trong thư mục skills/
 """
 import argparse
 import sys
@@ -11,6 +11,7 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+SKILLS = ROOT / "skills"
 
 
 def package(skill_dir: Path) -> int:
@@ -36,7 +37,7 @@ def main():
     ap.add_argument("--all", action="store_true")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
-    dirs = [p for p in ROOT.iterdir() if (p / "SKILL.md").exists()] if args.all else [ROOT / s for s in args.skills]
+    dirs = [p for p in SKILLS.iterdir() if (p / "SKILL.md").exists()] if args.all else [SKILLS / s for s in args.skills]
     if not dirs:
         sys.exit("Chưa chọn skill nào.")
     for d in sorted(dirs):

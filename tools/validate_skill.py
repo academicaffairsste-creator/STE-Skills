@@ -13,7 +13,7 @@ Kiểm tra:
 - Không nhắc nguồn tham khảo bên ngoài (github, skills.sh...) - lỗi.
 
 Cách dùng:
-    python tools/validate_skill.py <thu_muc_skill> [<thu_muc_skill> ...]
+    python tools/validate_skill.py skills/<ten-skill> [...]      # hoặc: skills/* để kiểm tra tất cả
 """
 import py_compile
 import re
