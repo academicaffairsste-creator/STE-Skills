@@ -1,7 +1,3 @@
-<p align="left">
-  <img src="docs/images/starttrain-logo.png" alt="Starttrain - The Next Analyst" width="300">
-</p>
-
 # STE Skills
 
 Kho lưu trữ **skill** và **prompt** của STE dành cho Claude, toàn bộ đã được Việt hóa.
