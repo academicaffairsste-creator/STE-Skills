@@ -5,7 +5,7 @@ Kho lưu trữ **skill** và **prompt** của STE dành cho Claude, toàn bộ �
 | Hạng mục | Số lượng | Là gì | Đi tới |
 |---|---|---|---|
 | **Skill** | **19** | Bộ hướng dẫn cài vào Claude (thư mục có `SKILL.md`, kèm script, mẫu biểu, ví dụ), dùng cho việc lặp lại theo quy trình cố định: biên bản họp, văn bản hành chính, SOP, hợp đồng, proposal, báo cáo, nhận xét nhân sự, dùng AI an toàn... | [Danh sách skill](#danh-sách-skill) |
-| **Prompt** | **16** | Câu lệnh mẫu tổng quát để copy - dán, dùng cho việc làm một lần, không cần cài đặt | [Bộ prompt](#bộ-prompt-ai-văn-phòng) |
+| **Prompt** | **20** | Câu lệnh mẫu tổng quát để copy - dán, dùng cho việc làm một lần, không cần cài đặt | [Bộ prompt](#bộ-prompt-ai-văn-phòng) |
 
 Skill và prompt là hai bộ riêng, không tính gộp.
 
@@ -71,13 +71,15 @@ Tổng cộng **19 skill**, mỗi skill có `SKILL.md` theo chuẩn Agent Skills
 
 ## Bộ prompt "AI Văn phòng"
 
-Ngoài skill, repo có thư mục [`prompts/`](./prompts/) chứa **16 prompt mẫu tổng quát** cho các việc làm một lần (không cần skill hay web app), chia theo nhóm người dùng. Mỗi prompt có các chỗ `[...]` để điền, dùng được cho nhiều tình huống trong cùng loại vấn đề:
+Ngoài skill, repo có thư mục [`prompts/`](./prompts/) chứa **20 prompt mẫu tổng quát** cho các việc làm một lần (không cần skill hay web app), chia theo nhóm người dùng. Mỗi prompt có các chỗ `[...]` để điền, dùng được cho nhiều tình huống trong cùng loại vấn đề:
 
 | Nhóm | Thư mục | Prompt |
 |---|---|---|
 | Việc văn phòng | [`prompts/van-phong/`](./prompts/van-phong/) | Phản hồi khách hàng không hài lòng, Công thức Excel / Google Sheets, Tóm tắt tài liệu dài, Viết tin nhắn khó nói |
 | Sinh viên | [`prompts/sinh-vien/`](./prompts/sinh-vien/) | Research tìm tài liệu, Phân tích dữ liệu khảo sát, Viết / tối ưu CV theo JD, Tóm tắt tài liệu trước giờ học, Trích dẫn tài liệu, Luyện phỏng vấn, Email gửi giảng viên |
 | Nhân viên Sales | [`prompts/nhan-vien-sales/`](./prompts/nhan-vien-sales/) | Trả lời khách hỏi tư vấn, Kịch bản tư vấn online, Tìm hiểu khách trước khi gặp, Tìm danh sách khách tiềm năng, Luyện tập với khách ảo |
+| Nhân viên Tài chính | [`prompts/nhan-vien-tai-chinh/`](./prompts/nhan-vien-tai-chinh/) | Tóm tắt xu hướng kinh tế, thị trường và tác động; Kế hoạch tài chính cho mở rộng, đầu tư |
+| Nhân viên Vận hành | [`prompts/nhan-vien-van-hanh/`](./prompts/nhan-vien-van-hanh/) | Kế hoạch vận hành cho đợt triển khai; Ngân sách chi phí vận hành |
 
 Mỗi prompt theo cấu trúc chuẩn 5 phần: **Mục tiêu và vai trò → Input → Nhiệm vụ → Yêu cầu / Quy tắc → Outputs** (có ví dụ tốt/chưa tốt và tiêu chí tự kiểm tra). Cách dùng: mở file, copy khối prompt, thay các chỗ `[...]` bằng thông tin của bạn rồi dán vào ChatGPT, Claude hoặc Gemini. Chi tiết xem [`prompts/README.md`](./prompts/README.md).
 
@@ -116,7 +118,7 @@ STE-Skills/
 ├── README.md
 ├── dist/                    # 19 file .zip sẵn để tải lên Claude (mỗi skill một file)
 ├── docs/images/             # Hình minh họa cho README
-├── prompts/                 # 16 prompt mẫu tổng quát "AI Văn phòng"
+├── prompts/                 # 20 prompt mẫu tổng quát "AI Văn phòng"
 ├── tools/                   # Công cụ cho người phát triển skill (xem cuối README)
 ├── <ten-skill>/             # 19 thư mục skill, cùng một khuôn:
 │   ├── SKILL.md             #   quy trình từng bước, câu hỏi mẫu, quy tắc quyết định, tình huống đặc biệt

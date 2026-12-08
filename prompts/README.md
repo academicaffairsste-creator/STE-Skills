@@ -1,6 +1,6 @@
 # Bộ prompt "AI Văn phòng"
 
-Thư mục này chứa **16 prompt mẫu tổng quát**, mỗi file giải quyết một loại vấn đề thường gặp của người đi làm và sinh viên. Mỗi prompt có các chỗ `[...]` để điền thông tin của bạn, nên một prompt dùng được cho nhiều tình huống khác nhau trong cùng loại vấn đề. Đây là những việc làm một lần, chỉ cần một câu lệnh tốt là ra kết quả, không cần file mẫu, skill hay web app.
+Thư mục này chứa **20 prompt mẫu tổng quát**, mỗi file giải quyết một loại vấn đề thường gặp của người đi làm và sinh viên. Mỗi prompt có các chỗ `[...]` để điền thông tin của bạn, nên một prompt dùng được cho nhiều tình huống khác nhau trong cùng loại vấn đề. Đây là những việc làm một lần, chỉ cần một câu lệnh tốt là ra kết quả, không cần file mẫu, skill hay web app.
 
 ## Danh sách prompt
 
@@ -22,6 +22,10 @@ Thư mục này chứa **16 prompt mẫu tổng quát**, mỗi file giải quy�
 | | [`nhan-vien-sales/03-tim-hieu-khach-truoc-khi-gap.md`](nhan-vien-sales/03-tim-hieu-khach-truoc-khi-gap.md) | Tìm hiểu khách doanh nghiệp trước buổi gặp: hồ sơ, tin tức, giả thuyết nhu cầu, câu hỏi khai thác (cần AI có tìm kiếm web) |
 | | [`nhan-vien-sales/04-tim-danh-sach-khach-tiem-nang.md`](nhan-vien-sales/04-tim-danh-sach-khach-tiem-nang.md) | Lập danh sách khách tiềm năng theo ngành và khu vực, có nguồn kiểm chứng (cần AI có tìm kiếm web) |
 | | [`nhan-vien-sales/05-luyen-tap-voi-khach-ao.md`](nhan-vien-sales/05-luyen-tap-voi-khach-ao.md) | AI nhập vai khách hàng khó tính để sales luyện tư vấn, xử lý từ chối, có chấm điểm |
+| Nhân viên Tài chính | [`nhan-vien-tai-chinh/01-tom-tat-xu-huong-kinh-te-thi-truong.md`](nhan-vien-tai-chinh/01-tom-tat-xu-huong-kinh-te-thi-truong.md) | Tóm tắt diễn biến tỷ giá, lãi suất, giá nguyên liệu... có nguồn, tính tác động bằng tiền lên doanh nghiệp, 3 kịch bản (cần AI có tìm kiếm web) |
+| | [`nhan-vien-tai-chinh/02-lap-ke-hoach-tai-chinh-mo-rong.md`](nhan-vien-tai-chinh/02-lap-ke-hoach-tai-chinh-mo-rong.md) | Kế hoạch tài chính cho mở rộng, đầu tư: cần bao nhiêu vốn, khi nào, lấy từ đâu, rủi ro và kịch bản |
+| Nhân viên Vận hành | [`nhan-vien-van-hanh/01-ke-hoach-van-hanh-trien-khai.md`](nhan-vien-van-hanh/01-ke-hoach-van-hanh-trien-khai.md) | Kế hoạch vận hành cho một đợt triển khai: mở điểm mới, ra mắt sản phẩm, chuyển đổi quy trình |
+| | [`nhan-vien-van-hanh/02-xay-dung-chi-phi-van-hanh.md`](nhan-vien-van-hanh/02-xay-dung-chi-phi-van-hanh.md) | Ngân sách chi phí vận hành theo tháng / quý / năm: phân loại chi phí, công thức ước tính, Pareto, 3 kịch bản |
 
 ## Cấu trúc một file prompt
 
