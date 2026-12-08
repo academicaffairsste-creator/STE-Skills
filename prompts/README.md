@@ -1,6 +1,6 @@
 # Bộ prompt "AI Văn phòng"
 
-Thư mục này chứa các **prompt mẫu tổng quát**, mỗi file giải quyết một loại vấn đề thường gặp của người đi làm và sinh viên. Mỗi prompt có các chỗ `[...]` để điền thông tin của bạn, nên một prompt dùng được cho nhiều tình huống khác nhau trong cùng loại vấn đề. Đây là những việc làm một lần, chỉ cần một câu lệnh tốt là ra kết quả, không cần file mẫu, skill hay web app.
+Thư mục này chứa **16 prompt mẫu tổng quát**, mỗi file giải quyết một loại vấn đề thường gặp của người đi làm và sinh viên. Mỗi prompt có các chỗ `[...]` để điền thông tin của bạn, nên một prompt dùng được cho nhiều tình huống khác nhau trong cùng loại vấn đề. Đây là những việc làm một lần, chỉ cần một câu lệnh tốt là ra kết quả, không cần file mẫu, skill hay web app.
 
 ## Danh sách prompt
 
@@ -18,6 +18,10 @@ Thư mục này chứa các **prompt mẫu tổng quát**, mỗi file giải quy
 | | [`sinh-vien/06-luyen-phong-van.md`](sinh-vien/06-luyen-phong-van.md) | AI nhập vai nhà tuyển dụng, phỏng vấn thử mọi vị trí và vòng phỏng vấn |
 | | [`sinh-vien/07-email-gui-giang-vien.md`](sinh-vien/07-email-gui-giang-vien.md) | Email xin gia hạn, phúc khảo, xin vắng, hỏi bài, xin thư giới thiệu... |
 | Nhân viên Sales | [`nhan-vien-sales/01-tra-loi-khach-hoi-tu-van.md`](nhan-vien-sales/01-tra-loi-khach-hoi-tu-van.md) | Trả lời khách hỏi tư vấn sản phẩm / dịch vụ trên mọi kênh, kể cả ngoài giờ |
+| | [`nhan-vien-sales/02-kich-ban-tu-van-online.md`](nhan-vien-sales/02-kich-ban-tu-van-online.md) | Kịch bản tư vấn online khai thác nhu cầu khách cho từng sản phẩm, kênh chat / gọi |
+| | [`nhan-vien-sales/03-tim-hieu-khach-truoc-khi-gap.md`](nhan-vien-sales/03-tim-hieu-khach-truoc-khi-gap.md) | Tìm hiểu khách doanh nghiệp trước buổi gặp: hồ sơ, tin tức, giả thuyết nhu cầu, câu hỏi khai thác (cần AI có tìm kiếm web) |
+| | [`nhan-vien-sales/04-tim-danh-sach-khach-tiem-nang.md`](nhan-vien-sales/04-tim-danh-sach-khach-tiem-nang.md) | Lập danh sách khách tiềm năng theo ngành và khu vực, có nguồn kiểm chứng (cần AI có tìm kiếm web) |
+| | [`nhan-vien-sales/05-luyen-tap-voi-khach-ao.md`](nhan-vien-sales/05-luyen-tap-voi-khach-ao.md) | AI nhập vai khách hàng khó tính để sales luyện tư vấn, xử lý từ chối, có chấm điểm |
 
 ## Cấu trúc một file prompt
 
